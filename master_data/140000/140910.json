@@ -1,0 +1,48 @@
+{
+  "round_id": 140910,
+  "game_mode": "TEAM",
+  "player_count": 4,
+  "played_at": "2026-11-29T13:00:40.0000",
+  "players": [
+    {
+      "rank_position": 1,
+      "player_name": "[🇯🇵最弱] 山田太郎",
+      "team": "🇯🇵最弱",
+      "emoji": "😁",
+      "score": "47.67",
+      "kills": 4
+    },
+    {
+      "rank_position": 2,
+      "player_name": "[けんた] けんた",
+      "team": "けんた",
+      "emoji": "🙄",
+      "score": "0.71",
+      "kills": 0
+    }
+  ],
+  "teams": [
+    {
+      "rank_position": 1,
+      "team_name": "🇯🇵最弱",
+      "score": "47.67",
+      "kills": 4
+    },
+    {
+      "rank_position": 2,
+      "team_name": "けんた",
+      "score": "0.71",
+      "kills": 0
+    }
+  ],
+  "minimap": {
+    "bm": "eAG9kUESwCAIAwP0/2/uBJBSR+2tXATXQFTYCACo3Ixl1WO/rWdqdtJ+0bN431mEtpvJVyqyv5IIqey0xDxgS+fXFXTZHk79NRfWRDqex8dYtx0Npvukq1XzlJZWj9IXBaa5nWLQHApowwPGUwMKnTGPhFYj0hj34g+ys9N8kWQ1k20Zrg1l3ZTlRPmzPUrbN59coU/xQ3YDY5gF4Q==",
+    "cp": {
+      "1": "#8B4513",
+      "2": "#9ca3af",
+      "3": "#30e870",
+      "4": "#994de5"
+    },
+    "sz": 30
+  }
+}
