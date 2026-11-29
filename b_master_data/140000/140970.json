@@ -1,0 +1,48 @@
+{
+  "round_id": 140970,
+  "game_mode": "TEAM",
+  "player_count": 4,
+  "played_at": "2026-11-29T07:15:10.000Z",
+  "players": [
+    {
+      "rank_position": 1,
+      "player_name": "[🇯🇵ONJ] 名無しws",
+      "team": "🇯🇵ONJ",
+      "emoji": "😧",
+      "score": "73.50",
+      "kills": 1
+    },
+    {
+      "rank_position": 2,
+      "player_name": "[🇯🇵最弱] 山田太郎",
+      "team": "🇯🇵最弱",
+      "emoji": "😁",
+      "score": "0.13",
+      "kills": 0
+    }
+  ],
+  "teams": [
+    {
+      "rank_position": 1,
+      "team_name": "🇯🇵ONJ",
+      "score": "73.50",
+      "kills": 1
+    },
+    {
+      "rank_position": 2,
+      "team_name": "🇯🇵最弱",
+      "score": "0.13",
+      "kills": 0
+    }
+  ],
+  "minimap": {
+    "bm": "eAHlklkSwzAIQwXV/c/cYY2VZHqB8mEHPTbbAWlhyNXMD6ODbC6YHnpa67kB7hdRTvIJq7WZRWw1rqxeUVMtFUgABsuGkaswaASk+sRCeU8+aU4mtYsi7yZow/aHXjirj5u4kj516CFRZovu2FNdJgjn5brOmMSnIN/uO7bo4sxgswvkuzoxf0B/H1EeU5+1f80V8QWAJgt2",
+    "cp": {
+      "1": "#8B4513",
+      "2": "#9ca3af",
+      "3": "#e830dd",
+      "4": "#9ca3af"
+    },
+    "sz": 30
+  }
+}
