@@ -1,0 +1,81 @@
+{
+  "round_id": 141532,
+  "game_mode": "TEAM",
+  "player_count": 7,
+  "played_at": "2026-11-30T13:38:06.000Z",
+  "players": [
+    {
+      "rank_position": 1,
+      "player_name": "[🍂たぬき] たぬきき",
+      "team": "🍂たぬき",
+      "emoji": "🥺",
+      "score": "21.87",
+      "kills": 7
+    },
+    {
+      "rank_position": 2,
+      "player_name": "[🍂たぬき] たいやき",
+      "team": "🍂たぬき",
+      "emoji": "🥺",
+      "score": "12.49",
+      "kills": 0
+    },
+    {
+      "rank_position": 3,
+      "player_name": "[🍂たぬき] たぬきち",
+      "team": "🍂たぬき",
+      "emoji": "🥺",
+      "score": "3.17",
+      "kills": 1
+    },
+    {
+      "rank_position": 4,
+      "player_name": "[🇯🇵マウス] いただきマウス",
+      "team": "🇯🇵マウス",
+      "emoji": "😍",
+      "score": "1.86",
+      "kills": 1
+    },
+    {
+      "rank_position": 5,
+      "player_name": "[🇯🇵東城会] 堂島大吾",
+      "team": "🇯🇵東城会",
+      "emoji": "😃",
+      "score": "0.12",
+      "kills": 3
+    }
+  ],
+  "teams": [
+    {
+      "rank_position": 1,
+      "team_name": "🍂たぬき",
+      "score": "37.53",
+      "kills": 8
+    },
+    {
+      "rank_position": 2,
+      "team_name": "🇯🇵マウス",
+      "score": "1.86",
+      "kills": 1
+    },
+    {
+      "rank_position": 3,
+      "team_name": "🇯🇵東城会",
+      "score": "0.12",
+      "kills": 3
+    }
+  ],
+  "minimap": {
+    "bm": "eAHFkdESwyAIBKE98P//uHMgBpOxfSwPEV1WGaK6QixDrihmajqpkQKACGl8CpmZICAQQJeVJfQy8uYmmlmpgHrwHdvm3hj1iHwXGwbKldkwVsFsl66IezzMDS/IGxHzSOqq0WUiDWmOyylP41pqlr/p5VTW3ThrvbLbDHdPIX5LTb/Tyrm+WNsOev6krZDpzX3S20nbbo+283+nQ8YYhybeg3GAQvELDXx0N/ABAHoGzg==",
+    "cp": {
+      "1": "#8B4513",
+      "2": "#9ca3af",
+      "3": "#e87530",
+      "4": "#8B4513",
+      "5": "#8B4513",
+      "6": "#8B4513",
+      "7": "#30e8d7"
+    },
+    "sz": 30
+  }
+}
