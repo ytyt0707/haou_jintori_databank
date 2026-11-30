@@ -1,0 +1,56 @@
+{
+  "round_id": 141614,
+  "game_mode": "TEAM",
+  "player_count": 5,
+  "played_at": "2026-11-30T18:04:04.000Z",
+  "players": [
+    {
+      "rank_position": 1,
+      "player_name": "[なきち] セッチ食うぞう",
+      "team": "なきち",
+      "emoji": "🍱",
+      "score": "5.23",
+      "kills": 4
+    },
+    {
+      "rank_position": 2,
+      "player_name": "名無しcP",
+      "team": "",
+      "emoji": "🐱",
+      "score": "0.13",
+      "kills": 1
+    },
+    {
+      "rank_position": 3,
+      "player_name": "[🍂たぬき] 名無しOx",
+      "team": "🍂たぬき",
+      "emoji": "🥺",
+      "score": "0.00",
+      "kills": 5
+    }
+  ],
+  "teams": [
+    {
+      "rank_position": 1,
+      "team_name": "なきち",
+      "score": "5.23",
+      "kills": 4
+    },
+    {
+      "rank_position": 2,
+      "team_name": "🍂たぬき",
+      "score": "0.00",
+      "kills": 5
+    }
+  ],
+  "minimap": {
+    "bm": "eAG1kNEKxTAIQ9Ww///lkbZrtOu4XNh8KOoxUWp2D3fzFnc0gLtvGFtd+A+FnIY4dQyz6FA1ZZglAAcfuSUtBwE6JKy0UXK1UsYlbXnqKR2+eyn39rslUDaPGuIQYnadvKd11hZtpRFhsUzMfzULRlUs1S+8jJfy4WfKzDfF8Y3t664nePQBCA==",
+    "cp": {
+      "1": "#8B4513",
+      "2": "#9ca3af",
+      "3": "#47e830",
+      "5": "#e230e8"
+    },
+    "sz": 30
+  }
+}
