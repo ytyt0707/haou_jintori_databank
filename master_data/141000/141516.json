@@ -1,0 +1,65 @@
+{
+  "round_id": 141516,
+  "game_mode": "TEAM",
+  "player_count": 6,
+  "played_at": "2026-11-30T21:46:14.0000",
+  "players": [
+    {
+      "rank_position": 1,
+      "player_name": "[くん民] バケモンBBS",
+      "team": "くん民",
+      "emoji": "🐹",
+      "score": "61.41",
+      "kills": 7
+    },
+    {
+      "rank_position": 2,
+      "player_name": "[なきち] 名無しYo",
+      "team": "なきち",
+      "emoji": "🦅",
+      "score": "18.52",
+      "kills": 10
+    },
+    {
+      "rank_position": 3,
+      "player_name": "[なきち] なきちbot",
+      "team": "なきち",
+      "emoji": "🤖",
+      "score": "0.69",
+      "kills": 3
+    },
+    {
+      "rank_position": 4,
+      "player_name": "[くん民] カプテテフしこ勢",
+      "team": "くん民",
+      "emoji": "😍",
+      "score": "0.00",
+      "kills": 4
+    }
+  ],
+  "teams": [
+    {
+      "rank_position": 1,
+      "team_name": "くん民",
+      "score": "61.41",
+      "kills": 7
+    },
+    {
+      "rank_position": 2,
+      "team_name": "なきち",
+      "score": "19.22",
+      "kills": 13
+    }
+  ],
+  "minimap": {
+    "bm": "eAF9kksSgDAIQ7GDuf+RnfApn4VdaMsjpAoivgDgnKPniFpEuRr0BIvmw6mSAKqHcW58LZrhDkUoLMlQiuB5vLbX3xTP5Y7MOq9c8N4oPijq2MsungFQm4fETb1xQ1Z6SOdh1Z1QMV0X1V/6Wxn/2mm0bfZ5ZQeGdo83kqyzMRepe9+gCFqd558sKaeCQxFt5z4hR7LCLWn42hzaWEVupwFpObofw87U66DV4pgrfvW9HG7jGjUvVgCyN0nrTXbXByLSDL8=",
+    "cp": {
+      "1": "#8B4513",
+      "2": "#9ca3af",
+      "4": "#e89830",
+      "5": "#e83042",
+      "6": "#e83042"
+    },
+    "sz": 30
+  }
+}

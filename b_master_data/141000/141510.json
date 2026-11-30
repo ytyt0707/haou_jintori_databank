@@ -1,0 +1,72 @@
+{
+  "round_id": 141510,
+  "game_mode": "TEAM",
+  "player_count": 6,
+  "played_at": "2026-11-30T12:26:45.000Z",
+  "players": [
+    {
+      "rank_position": 1,
+      "player_name": "[ラー軍] ハトホル神",
+      "team": "ラー軍",
+      "emoji": "🐂",
+      "score": "53.91",
+      "kills": 7
+    },
+    {
+      "rank_position": 2,
+      "player_name": "[ラー軍] ホルス神 𓅃",
+      "team": "ラー軍",
+      "emoji": "🦅",
+      "score": "29.67",
+      "kills": 14
+    },
+    {
+      "rank_position": 3,
+      "player_name": "[なきち] なきちbot",
+      "team": "なきち",
+      "emoji": "🤖",
+      "score": "5.71",
+      "kills": 2
+    },
+    {
+      "rank_position": 4,
+      "player_name": "[くん民] カプテテフしこ勢",
+      "team": "くん民",
+      "emoji": "😍",
+      "score": "0.12",
+      "kills": 2
+    }
+  ],
+  "teams": [
+    {
+      "rank_position": 1,
+      "team_name": "ラー軍",
+      "score": "83.59",
+      "kills": 21
+    },
+    {
+      "rank_position": 2,
+      "team_name": "なきち",
+      "score": "5.71",
+      "kills": 2
+    },
+    {
+      "rank_position": 3,
+      "team_name": "くん民",
+      "score": "0.12",
+      "kills": 2
+    }
+  ],
+  "minimap": {
+    "bm": "eAF9kUEWAyEIQxmV3v/I8wIBscW6UfkGCIqIyOzXWoAXuv7QhXXTGuzoQhcdHQCq2tExBrAChxZ7OEqqQZ8HdLuCVNWxAN6pOI3cXpZSOJq7LlvOpgtV11tVWsKsfrUxjpPCmupEFrPkNA2zOXfrv1DG4TSg/cJJE9kPogYTRrl8YBM0yidJcGChnaChGFc8rDgtwCAuFVLA8DcslOKLNmsUzljZrL69iEYLRF/zg0D6Pei+1K52NE8vzMYLHA==",
+    "cp": {
+      "1": "#8B4513",
+      "2": "#9ca3af",
+      "3": "#30e870",
+      "4": "#30e870",
+      "5": "#e830a9",
+      "6": "#30e8d7"
+    },
+    "sz": 30
+  }
+}
