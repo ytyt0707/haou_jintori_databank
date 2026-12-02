@@ -1,0 +1,57 @@
+{
+  "round_id": 142312,
+  "game_mode": "TEAM",
+  "player_count": 5,
+  "played_at": "2026-12-02T16:47:58.0000",
+  "players": [
+    {
+      "rank_position": 1,
+      "player_name": "名無しPA",
+      "team": "",
+      "emoji": "🐶",
+      "score": "30.61",
+      "kills": 5
+    },
+    {
+      "rank_position": 2,
+      "player_name": "[🇯🇵陽キャ] 千歳朔",
+      "team": "🇯🇵陽キャ",
+      "emoji": "🤓",
+      "score": "15.62",
+      "kills": 0
+    },
+    {
+      "rank_position": 3,
+      "player_name": "[陣取り] 最弱王ですぅぅぅ",
+      "team": "陣取り",
+      "emoji": "😈",
+      "score": "3.89",
+      "kills": 2
+    }
+  ],
+  "teams": [
+    {
+      "rank_position": 1,
+      "team_name": "🇯🇵陽キャ",
+      "score": "15.62",
+      "kills": 0
+    },
+    {
+      "rank_position": 2,
+      "team_name": "陣取り",
+      "score": "3.89",
+      "kills": 2
+    }
+  ],
+  "minimap": {
+    "bm": "eAG1kUsOxCAMQ02T3P/Ko/zAUDTSLCaLBuXF2G2BLKWKiWoRbwT7+D/KxhdvMo5jB8p+0jP6yb+rdZOf2j3cz5Tufms515uWNNpJdftdMDPkwxcZQtVBlIgkpVBBYyNpG1W01mLSMdYXaSpRAMZInCmmq+MJK19pUyri0vJ+vLPWRBYkmjtmdtUyzasfuHjO61CZgSvFdF6p1g07rfyr9Rv55AP3cAd0",
+    "cp": {
+      "1": "#8B4513",
+      "2": "#9ca3af",
+      "3": "#59e830",
+      "4": "#514de5",
+      "5": "#d4c811"
+    },
+    "sz": 30
+  }
+}
