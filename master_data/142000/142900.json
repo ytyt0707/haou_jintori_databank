@@ -1,0 +1,48 @@
+{
+  "round_id": 142900,
+  "game_mode": "TEAM",
+  "player_count": 4,
+  "played_at": "2026-12-04T00:34:52.0000",
+  "players": [
+    {
+      "rank_position": 1,
+      "player_name": "[🍂たぬき] 鈴木",
+      "team": "🍂たぬき",
+      "emoji": "🥺",
+      "score": "76.35",
+      "kills": 3
+    },
+    {
+      "rank_position": 2,
+      "player_name": "[なきち] なきなき",
+      "team": "なきち",
+      "emoji": "🍣",
+      "score": "3.81",
+      "kills": 1
+    }
+  ],
+  "teams": [
+    {
+      "rank_position": 1,
+      "team_name": "🍂たぬき",
+      "score": "76.35",
+      "kills": 3
+    },
+    {
+      "rank_position": 2,
+      "team_name": "なきち",
+      "score": "3.81",
+      "kills": 1
+    }
+  ],
+  "minimap": {
+    "bm": "eAF9k1ESxCAIQ1G4/5l3AyJDJ+iHCo9EbVXk2/ZpnldVFUGPUXy69z6ayPce6sA9X9FEY5nluKr7bDnuuYrWwjYrvrMV7UlRzLSqEE/0GlPtEXJnt3VjpnXpSO/Jpj1nQf68jPs4UDNDHaeWtFudCBRi/iX1YE4dGu4Zsy7KcC6L28PVfqCBuuJ58e7tZ+b1Nh60tiVhFu/g3/8A7E0Iyw==",
+    "cp": {
+      "1": "#8B4513",
+      "2": "#9ca3af",
+      "3": "#8B4513",
+      "4": "#e830ba"
+    },
+    "sz": 30
+  }
+}
