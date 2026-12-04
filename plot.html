@@ -77,6 +77,15 @@
         
         .hidden { display: none !important; }
     </style>
+    <style>
+        /* ナビが4つになったので、スマホ幅ではタイトルの下に折り返して並べる */
+        .nav-links a { white-space: nowrap; }
+        @media (max-width: 600px) {
+            header { flex-direction: column; align-items: stretch; gap: 4px; }
+            .nav-links { display: flex; flex-wrap: wrap; gap: 4px; }
+            .nav-links a { margin-left: 0; }
+        }
+    </style>
 </head>
 <body>
 
@@ -86,6 +95,7 @@
             <a href="index.html">総合ランキング</a>
             <a href="archive.html">過去試合記録</a>
             <a href="plot.html" class="active">複数データプロット</a>
+            <a href="event.html">イベント</a>
         </div>
     </header>
 

@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>イベント - 陣取りデータバンク</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Yomogi&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-base: #1a1d24;
+            --bg-panel: #222;
+            --text-main: #e0e0e0;
+            --deep-blue: #007bb5;
+            --border-color: #333;
+            --highlight: rgba(0, 123, 181, 0.15);
+            --gold: #e0b84a;
+            --silver: #b8c0c8;
+            --bronze: #c8834a;
+        }
+        body {
+            margin: 0;
+            font-family: 'Yomogi', sans-serif;
+            background-color: var(--bg-base);
+            color: var(--text-main);
+            font-size: 0.85rem;
+        }
+        header {
+            background-color: #111;
+            border-bottom: 1px solid var(--deep-blue);
+            padding: 6px 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        .site-title { font-size: 1.1rem; color: var(--deep-blue); margin: 0; }
+        .nav-links a { color: #ccc; text-decoration: none; margin-left: 15px; font-size: 0.85rem; padding: 3px 8px; border-radius: 3px; transition: all 0.2s; }
+        .nav-links a:hover, .nav-links a.active { background-color: var(--deep-blue); color: #fff; }
+
+        .control-panel {
+            background-color: var(--bg-panel);
+            margin: 8px 10px;
+            padding: 6px 10px;
+            border-radius: 4px;
+            border: 1px solid var(--border-color);
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            align-items: center;
+        }
+        .control-group { display: flex; gap: 4px; align-items: center; }
+        .control-label { color: #888; font-size: 0.75rem; margin-right: 2px; }
+        input[type="text"] {
+            background-color: #111; border: 1px solid #555; color: #fff;
+            padding: 3px 6px; border-radius: 3px; font-family: 'Yomogi', sans-serif; width: 160px;
+        }
+        input[type="text"]:focus { outline: none; border-color: var(--deep-blue); }
+        button {
+            background-color: #333; color: #fff; border: 1px solid #555;
+            padding: 3px 8px; border-radius: 3px; cursor: pointer;
+            font-family: 'Yomogi', sans-serif; font-size: 0.8rem;
+            transition: all 0.2s;
+        }
+        button:hover { background-color: #444; }
+        button.active { background-color: var(--deep-blue); border-color: var(--deep-blue); }
+        select.dropdown-select {
+            background-color: #111; border: 1px solid #555; color: #fff;
+            padding: 3px 20px 3px 6px; border-radius: 3px; font-family: 'Yomogi', sans-serif;
+            font-size: 0.8rem; cursor: pointer; appearance: none; max-width: 320px;
+            background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffffff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+            background-repeat: no-repeat; background-position: right 4px center; background-size: 12px;
+        }
+        select.dropdown-select:focus { outline: none; border-color: var(--deep-blue); }
+
+        /* 🏆 イベント情報 */
+        .event-info {
+            background-color: var(--bg-panel);
+            margin: 8px 10px;
+            padding: 10px 14px;
+            border-radius: 4px;
+            border: 1px solid var(--border-color);
+            border-left: 3px solid var(--deep-blue);
+        }
+        .event-title-row { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+        .event-title { font-size: 1.15rem; color: #fff; margin: 0; }
+        .event-subtitle { color: #999; font-size: 0.8rem; }
+        .status-badge {
+            font-size: 0.7rem; padding: 1px 7px; border-radius: 10px; border: 1px solid;
+            white-space: nowrap;
+        }
+        .status-live { color: #ff6b6b; border-color: #ff6b6b; animation: pulse 2s infinite; }
+        .status-upcoming { color: #7fc8ff; border-color: #7fc8ff; }
+        .status-finished { color: #888; border-color: #555; }
+        @keyframes pulse { 50% { opacity: 0.45; } }
+        .event-meta { display: flex; flex-wrap: wrap; gap: 4px 18px; margin-top: 6px; color: #aaa; font-size: 0.78rem; }
+        .event-meta b { color: #ddd; font-weight: normal; }
+        .session-chip {
+            display: inline-block; background: #111; border: 1px solid #333; border-radius: 3px;
+            padding: 0 6px; margin: 0 3px 3px 0; font-size: 0.75rem; color: #ccc;
+        }
+        .session-chip.x2 { border-color: #a07c2a; color: var(--gold); }
+        .session-row { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 8px; margin-bottom: 2px; }
+        .session-range { color: #ccc; font-size: 0.78rem; }
+        .range-sub { color: #777; font-size: 0.72rem; }
+        details.rules { margin-top: 6px; }
+        details.rules summary { cursor: pointer; color: var(--deep-blue); font-size: 0.8rem; user-select: none; }
+        details.rules ul { margin: 6px 0 0 0; padding-left: 18px; color: #bbb; font-size: 0.78rem; line-height: 1.6; }
+        .event-notes { margin-top: 6px; color: #777; font-size: 0.72rem; line-height: 1.5; }
+
+        /* 🥇 表彰台 */
+        .podium { display: flex; gap: 8px; margin: 8px 10px; flex-wrap: wrap; }
+        .podium-card {
+            flex: 1 1 160px; background: var(--bg-panel); border: 1px solid var(--border-color);
+            border-radius: 4px; padding: 8px 12px; display: flex; align-items: center; gap: 10px;
+        }
+        .podium-card .medal { font-size: 1.6rem; }
+        .podium-card .p-name { color: #fff; font-size: 0.95rem; }
+        .podium-card .p-name a { color: inherit; text-decoration: none; }
+        .podium-card .p-name a:hover { text-decoration: underline; }
+        .podium-card .p-pt { color: #aaa; font-size: 0.75rem; }
+        .podium-card.r1 { border-color: #6b5a24; } .podium-card.r1 .p-total { color: var(--gold); }
+        .podium-card.r2 { border-color: #4a5058; } .podium-card.r2 .p-total { color: var(--silver); }
+        .podium-card.r3 { border-color: #5e4024; } .podium-card.r3 .p-total { color: var(--bronze); }
+        .p-total { font-size: 1.1rem; }
+
+        /* 📊 テーブル */
+        .section-title { margin: 14px 10px 0; color: #999; font-size: 0.8rem; }
+        .table-wrapper { width: 100%; text-align: center; margin-top: 6px; }
+        .table-container {
+            overflow-x: auto; background-color: var(--bg-panel); border: 1px solid var(--border-color);
+            display: inline-block; text-align: left; max-width: calc(100% - 20px);
+        }
+        table { width: auto; border-collapse: collapse; font-size: 0.8rem; white-space: nowrap; }
+        th, td { padding: 2px 12px; text-align: right; border-bottom: 1px solid #2a2a2a; }
+        th { background-color: #111; color: #999; font-weight: normal; position: sticky; top: 0; z-index: 10; padding-top: 4px; padding-bottom: 4px; }
+        th.sortable { cursor: pointer; }
+        th.sortable:hover { color: #fff; }
+        th.sorted { color: var(--deep-blue); }
+        th.col-left, td.col-left { text-align: left; }
+        th.col-center, td.col-center { text-align: center; }
+        tr:hover { background-color: var(--highlight); }
+        td.rank { color: #888; text-align: center; }
+        td.total { color: #fff; }
+        tr.r1 td.total { color: var(--gold); } tr.r2 td.total { color: var(--silver); } tr.r3 td.total { color: var(--bronze); }
+        td.sub { color: #888; }
+        th.sess, td.sess { border-left: 1px solid #2a2a2a; font-size: 0.75rem; }
+        td.sess { color: #999; }
+        .name-link { color: #ccc; text-decoration: none; }
+        .name-link:hover { text-decoration: underline; color: #fff; }
+        tr.dq td { color: #555 !important; }
+        tr.nogame td, tr.nogame .name-link { color: #555; }
+        tr.dq .name-link { color: #555; text-decoration: line-through; }
+        .dq-tag { color: #c55; font-size: 0.7rem; border: 1px solid #733; border-radius: 3px; padding: 0 4px; margin-left: 4px; cursor: help; }
+        .empty-msg { padding: 20px 30px; color: #777; text-align: center; }
+
+        /* 🗂️ 試合一覧 */
+        details.match-list { margin: 14px 10px 30px; }
+        details.match-list > summary { cursor: pointer; color: var(--deep-blue); font-size: 0.85rem; user-select: none; }
+        .match-entry { display: inline-block; margin-right: 10px; color: #999; }
+        .match-entry.win { color: #fff; }
+        .match-entry .k { color: #666; font-size: 0.72rem; }
+        .match-id { color: #7fc8ff; text-decoration: none; }
+        .match-id:hover { text-decoration: underline; }
+        .mult-tag { color: var(--gold); font-size: 0.7rem; }
+
+        #viewButtons button.future { color: #666; border-style: dashed; }
+        #viewButtons button.live-now::before { content: '● '; color: #ff6b6b; }
+        .session-state { font-size: 0.68rem; color: #777; }
+        .session-state.live { color: #ff6b6b; }
+        th.sess { cursor: pointer; }
+        th.sess:hover { color: #fff; }
+        td.sess .sd { color: #666; font-size: 0.68rem; margin-left: 3px; }
+
+        /* 🏷️ 種類バッジ */
+        .kind-badge { font-size: 0.7rem; padding: 1px 7px; border-radius: 3px; white-space: nowrap; }
+        .kind-大会 { background: #2a3a4a; color: #7fc8ff; }
+        .kind-紅白戦 { background: #4a2a2a; color: #ff9a9a; }
+        .div-desc { margin: 4px 10px 0; color: #888; font-size: 0.75rem; }
+        th.key-col { color: #ccc; }
+        td.key-col { color: #fff; }
+        tr.r1 td.key-col { color: var(--gold); } tr.r2 td.key-col { color: var(--silver); } tr.r3 td.key-col { color: var(--bronze); }
+        td.grp { color: #999; font-size: 0.75rem; }
+
+        /* ⚔️ 陣営対決 */
+        .versus { display: flex; gap: 8px; margin: 8px 10px; flex-wrap: wrap; align-items: stretch; }
+        .vs-card {
+            flex: 1 1 200px; background: var(--bg-panel); border: 1px solid var(--border-color);
+            border-radius: 4px; padding: 10px 14px; position: relative;
+        }
+        .vs-card.winner { border-color: #6b5a24; box-shadow: 0 0 0 1px #6b5a24 inset; }
+        .vs-card .vs-name { font-size: 1.05rem; color: #fff; }
+        .vs-card .vs-name a { color: inherit; text-decoration: none; }
+        .vs-card .vs-name a:hover { text-decoration: underline; }
+        .vs-card .vs-crown { color: var(--gold); font-size: 0.75rem; margin-left: 6px; }
+        .vs-card .vs-main { font-size: 1.5rem; margin: 2px 0; color: #ddd; }
+        .vs-card.winner .vs-main { color: var(--gold); }
+        .vs-card .vs-main small { font-size: 0.75rem; color: #888; margin-left: 4px; }
+        .vs-card .vs-sub { color: #999; font-size: 0.75rem; }
+        .vs-card .vs-alias { color: #666; font-size: 0.7rem; }
+        .vs-sep { align-self: center; color: #c55; font-size: 1.1rem; }
+        .vs-bar { display: flex; height: 6px; margin: 0 10px 4px; border-radius: 3px; overflow: hidden; background: #111; }
+        .vs-bar span { display: block; height: 100%; }
+        footer { color: #555; font-size: 0.7rem; text-align: center; padding: 10px 0 20px; }
+
+        @media (max-width: 600px) {
+            header { flex-direction: column; align-items: stretch; gap: 4px; }
+            .nav-links { display: flex; flex-wrap: wrap; gap: 4px; }
+            .nav-links a { margin-left: 0; white-space: nowrap; }
+            .event-info, .control-panel { overflow-wrap: anywhere; }
+            .event-meta { flex-direction: column; }
+            .podium-card { flex-basis: 100%; padding: 5px 10px; }
+            .vs-sep { display: none; }
+            .podium-card .medal { font-size: 1.2rem; }
+            th, td { padding: 2px 6px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1 class="site-title">陣取り データバンク</h1>
+        <div class="nav-links">
+            <a href="index.html">総合ランキング</a>
+            <a href="archive.html">過去試合記録</a>
+            <a href="plot.html">複数データプロット</a>
+            <a href="event.html" class="active">イベント</a>
+        </div>
+    </header>
+
+    <div class="control-panel">
+        <div class="control-group">
+            <span class="control-label">イベント</span>
+            <select id="eventSelect" class="dropdown-select" onchange="selectEvent(this.value)"></select>
+        </div>
+        <div class="control-group" id="divisionButtons"></div>
+        <div class="control-group" id="viewButtons"></div>
+        <div class="control-group">
+            <input type="text" id="searchInput" placeholder="🔍 名前で絞り込み..." oninput="render()">
+        </div>
+    </div>
+
+    <div id="eventInfo"></div>
+    <div id="highlight"></div>
+
+    <div class="section-title" id="rankingTitle"></div>
+    <div class="div-desc" id="divDesc"></div>
+    <div class="table-wrapper">
+        <div class="table-container" id="rankingTable"></div>
+    </div>
+
+    <details class="match-list" id="matchList">
+        <summary id="matchListSummary">集計対象の試合</summary>
+        <div class="table-wrapper">
+            <div class="table-container" id="matchTable"></div>
+        </div>
+    </details>
+
+    <footer id="footer"></footer>
+
+    <script>
+        const DATA_DIR = 'public_data/events/';
+        const STATUS_LABEL = { live: '開催中', upcoming: '開催予定', finished: '終了' };
+        const MEDALS = ['🥇', '🥈', '🥉'];
+        const WEEKDAYS = ['日', '月', '火', '水', '木', '金', '土'];
+        // 指標の定義（sessions配列の並び: [試合, キル, 1位, 2位, 占領%]）
+        const METRICS = {
+            total:   { label: '合計pt', unit: 'pt' },
+            rank_pt: { label: '1位pt', unit: 'pt' },
+            kill_pt: { label: 'キルpt', unit: 'pt' },
+            wins:    { label: '1位', unit: '回' },
+            seconds: { label: '2位', unit: '回' },
+            kills:   { label: 'キル', unit: 'キル' },
+            score:   { label: '占領%', unit: '%', fmt: v => v.toFixed(2) },
+            games:   { label: '試合', unit: '試合' },
+        };
+        const fmtMetric = (key, v) => (METRICS[key].fmt ? METRICS[key].fmt(v) : v);
+
+        let eventIndex = [];
+        let current = null;      // 現在のイベントデータ
+        let currentDiv = null;   // 現在の部門キー
+        let sortKey = 'primary';
+        let currentView = 'all'; // 'all' か 開催日のindex
+
+        const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+        function fmtDate(iso, withDay = true) {
+            const d = new Date(iso);
+            const md = `${d.getMonth() + 1}/${d.getDate()}`;
+            return withDay ? `${md}(${WEEKDAYS[d.getDay()]})` : md;
+        }
+        function fmtTime(iso) {
+            const d = new Date(iso);
+            return `${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}`;
+        }
+        function sessionLabel(s) {
+            const sd = new Date(s.start), ed = new Date(s.end);
+            const sameDay = sd.toDateString() === ed.toDateString();
+            return `${fmtDate(s.start)} ${fmtTime(s.start)}〜${sameDay ? '' : fmtDate(s.end) + ' '}${fmtTime(s.end)}`;
+        }
+        function sessionState(s) {
+            const now = new Date();
+            if (now < new Date(s.start)) return 'future';
+            if (now < new Date(s.end)) return 'live';
+            return 'done';
+        }
+        function profileUrl(div, name) {
+            return (div.entity === 'team' ? 'team.html' : 'personal.html') + '?name=' + encodeURIComponent(name);
+        }
+        function primaryKeys(div) {
+            return div.scoring.type === 'points' ? ['total', 'rank_pt', 'kills'] : div.scoring.keys;
+        }
+        function scoringText(div) {
+            if (div.scoring.type === 'points') return `1位 ${div.scoring.win_pt}pt ／ ${div.scoring.kills_per_pt}キル 1pt`;
+            return div.scoring.keys.map(k => METRICS[k].label.replace('%', '面積')).join(' → ') + ' の順で比較';
+        }
+
+        async function init() {
+            try {
+                const res = await fetch(DATA_DIR + 'index.json', { cache: 'no-cache' });
+                eventIndex = (await res.json()).events;
+            } catch (e) {
+                document.getElementById('rankingTable').innerHTML = '<div class="empty-msg">イベントデータを読み込めませんでした</div>';
+                return;
+            }
+            const sel = document.getElementById('eventSelect');
+            sel.innerHTML = eventIndex.map(ev =>
+                `<option value="${esc(ev.id)}">${ev.status === 'live' ? '🔴 ' : ''}${esc(fmtDate(ev.start, false))}【${esc(ev.kind)}】${esc(ev.title)}</option>`
+            ).join('');
+
+            const wanted = new URLSearchParams(location.search).get('id');
+            const first = eventIndex.find(e => e.id === wanted) || eventIndex[0];
+            if (first) selectEvent(first.id, true);
+        }
+
+        async function selectEvent(id, fromUrl = false) {
+            document.getElementById('eventSelect').value = id;
+            const res = await fetch(DATA_DIR + encodeURIComponent(id) + '.json', { cache: 'no-cache' });
+            current = await res.json();
+            const params = new URLSearchParams(location.search);
+            const wantedDiv = fromUrl ? params.get('div') : null;
+            currentDiv = current.division_order.includes(wantedDiv) ? wantedDiv : current.division_order[0];
+            const wantedView = fromUrl ? params.get('view') : null;
+            currentView = (wantedView !== null && wantedView !== 'all' && current.sessions[+wantedView]) ? +wantedView : 'all';
+            if (current.sessions.length <= 1) currentView = 'all';
+            sortKey = 'primary';
+            updateUrl();
+            renderEventInfo();
+            renderDivisionButtons();
+            render();
+        }
+
+        function updateUrl() {
+            const url = new URL(location);
+            url.searchParams.set('id', current.id);
+            url.searchParams.set('div', currentDiv);
+            if (current.sessions.length > 1) url.searchParams.set('view', currentView);
+            else url.searchParams.delete('view');
+            history.replaceState(null, '', url);
+        }
+
+        function selectDivision(key) {
+            currentDiv = key;
+            sortKey = 'primary';
+            updateUrl();
+            renderDivisionButtons();
+            render();
+        }
+        function selectView(v) {
+            currentView = v;
+            updateUrl();
+            render();
+        }
+        function setSort(key) {
+            sortKey = key;
+            render();
+        }
+
+        // 対象部門が一部のモードだけのとき「うちチーム戦N」を添える
+        function modeBreakdown(s) {
+            const modes = [...new Set(current.division_order.map(k => current.divisions[k].mode))];
+            if (!s.mode_counts || modes.length >= Object.keys(s.mode_counts).length) return '';
+            const label = { TEAM: 'チーム戦', SOLO: 'ソロ戦' };
+            return '、うち' + modes.map(m => `${label[m] || m}${s.mode_counts[m] || 0}`).join('・');
+        }
+
+        function renderEventInfo() {
+            const ev = current;
+            const idLink = id => `<a class="match-id" href="archive.html?id=${id}">#${id}</a>`;
+            const sessions = ev.sessions.map(s => `
+                <div class="session-row">
+                    <span class="session-chip${s.multiplier > 1 ? ' x2' : ''}">${esc(sessionLabel(s))}${s.multiplier > 1 ? ` ×${s.multiplier}` : ''}</span>
+                    ${ev.sessions.length > 1 ? `<span class="session-state ${sessionState(s)}">${{ future: '予定', live: '開催中', done: '終了' }[sessionState(s)]}</span>` : ''}
+                    ${s.first_id != null
+                        ? `<span class="session-range">試合ID ${idLink(s.first_id)} 〜 ${idLink(s.last_id)}
+                           <span class="range-sub">（${s.count}試合${modeBreakdown(s)}・${ev.time_basis === 'start' ? '開始' : '終了'}時刻 ${esc(fmtTime(s.first_t))}〜${esc(fmtTime(s.last_t))}）</span></span>`
+                        : `<span class="range-sub">${sessionState(s) === 'future' ? '' : '対象試合なし'}</span>`}
+                </div>`
+            ).join('');
+            const divRules = ev.division_order.map(k => {
+                const d = ev.divisions[k];
+                return `<span><b>${esc(d.label)}</b> ${esc(scoringText(d))}</span>`;
+            }).join('');
+            document.getElementById('eventInfo').innerHTML = `
+                <div class="event-info">
+                    <div class="event-title-row">
+                        <span class="kind-badge kind-${esc(ev.kind)}">${esc(ev.kind)}</span>
+                        <h2 class="event-title">${esc(ev.title)}</h2>
+                        <span class="status-badge status-${esc(ev.status)}">${STATUS_LABEL[ev.status] || ''}</span>
+                        <span class="event-subtitle">${esc(ev.subtitle || '')}</span>
+                    </div>
+                    <div class="event-meta">
+                        ${ev.organizer ? `<span>主催 <b>${esc(ev.organizer)}</b></span>` : ''}
+                        <span>集計試合数 <b>${ev.match_count}</b></span>
+                        ${divRules}
+                    </div>
+                    <div class="event-meta"><span>開催時間・集計範囲</span><div>${sessions}</div></div>
+                    ${ev.rules.length ? `<details class="rules"><summary>ルール詳細</summary><ul>${ev.rules.map(r => `<li>${esc(r)}</li>`).join('')}</ul></details>` : ''}
+                    ${ev.notes.length ? `<div class="event-notes">${ev.notes.map(n => '※ ' + esc(n)).join('<br>')}</div>` : ''}
+                </div>`;
+            document.getElementById('footer').textContent =
+                `最終集計: ${ev.generated_at.replace('T', ' ')}（試合ID ${ev.last_round_id ?? '-'} まで）`;
+        }
+
+        function renderDivisionButtons() {
+            document.getElementById('divisionButtons').innerHTML = current.division_order.map(k =>
+                `<button class="${k === currentDiv ? 'active' : ''}" onclick="selectDivision('${k}')">${esc(current.divisions[k].label)}</button>`
+            ).join('');
+        }
+
+        function renderViewButtons() {
+            const box = document.getElementById('viewButtons');
+            if (current.sessions.length <= 1) { box.innerHTML = ''; return; }
+            box.innerHTML = `<span class="control-label">表示</span>` +
+                `<button class="${currentView === 'all' ? 'active' : ''}" onclick="selectView('all')">総合</button>` +
+                current.sessions.map((se, i) => {
+                    const st = sessionState(se);
+                    const cls = [currentView === i ? 'active' : '', st === 'future' ? 'future' : '', st === 'live' ? 'live-now' : ''].join(' ');
+                    return `<button class="${cls}" onclick="selectView(${i})" title="${esc(sessionLabel(se))}">${esc(fmtDate(se.start))}</button>`;
+                }).join('');
+        }
+
+        // 1開催日ぶんの成績から行を作る
+        function rowFromSession(div, r, i) {
+            const [games, kills, wins, seconds, score] = r.sessions[i];
+            const row = { ...r, games, kills, wins, seconds, score };
+            if (div.scoring.type === 'points') {
+                const mult = current.sessions[i].multiplier || 1;
+                row.rank_pt = wins * mult * div.scoring.win_pt;
+                row.kill_pt = Math.floor(kills * mult / div.scoring.kills_per_pt);
+                row.total = row.rank_pt + row.kill_pt;
+            }
+            return row;
+        }
+        function viewRows(div) {
+            if (currentView === 'all') return div.rows.map(r => ({ ...r }));
+            return div.rows.map(r => rowFromSession(div, r, currentView));
+        }
+
+        // 並び替えと順位付け（同値は同順位、失格・0試合は順位なし）
+        function rankRows(div, rows, key = sortKey) {
+            const keys = key === 'primary' ? primaryKeys(div) : [key, ...primaryKeys(div)];
+            const out = r => !!r.dq || r.games === 0;
+            const cmp = (a, b) => {
+                for (const k of keys) if (b[k] !== a[k]) return b[k] - a[k];
+                return a.name.localeCompare(b.name);
+            };
+            rows.sort((a, b) => (out(a) - out(b)) || cmp(a, b));
+            const rankKeys = key === 'primary' ? primaryKeys(div) : [key];
+            let rank = 0, prev = null;
+            rows.forEach((r, i) => {
+                if (out(r)) { r._rank = null; return; }
+                const cur = rankKeys.map(k => r[k]).join('|');
+                if (cur !== prev) { rank = i + 1; prev = cur; }
+                r._rank = rank;
+            });
+            return rows;
+        }
+
+        function render() {
+            if (!current) return;
+            const div = current.divisions[currentDiv];
+            const q = document.getElementById('searchInput').value.trim().toLowerCase();
+            renderViewButtons();
+            const rows = viewRows(div);
+            if (div.faction) renderVersus(div, rows); else renderPodium(div, rows);
+            renderRanking(div, rows, q);
+            renderMatches(div, q);
+        }
+
+        function nameCell(div, r) {
+            const title = r.aliases && r.aliases.length ? ` title="記録上の名前: ${esc(r.aliases.join(' / '))}"` : '';
+            return `<a class="name-link" href="${profileUrl(div, r.link || r.name)}"${title}>${esc(r.name)}</a>`;
+        }
+
+        function renderPodium(div, rows) {
+            const main = primaryKeys(div)[0];
+            const top = rankRows(div, rows.map(r => ({ ...r })), 'primary').filter(r => r._rank && r._rank <= 3 && r[main] > 0);
+            document.getElementById('highlight').innerHTML = `<div class="podium">${top.map(r => `
+                <div class="podium-card r${r._rank}">
+                    <span class="medal">${MEDALS[r._rank - 1]}</span>
+                    <div>
+                        <div class="p-name">${nameCell(div, r)}</div>
+                        <div class="p-pt"><span class="p-total">${fmtMetric(main, r[main])}${METRICS[main].unit}</span>
+                            ${['wins', 'kills', 'score'].filter(k => k !== main).map(k => `${METRICS[k].label} ${fmtMetric(k, r[k])}`).join(' ／ ')}</div>
+                    </div>
+                </div>`).join('')}</div>`;
+        }
+
+        // ⚔️ 紅白戦の陣営対決カード
+        const FACTION_COLORS = ['#c0504d', '#4f81bd', '#9bbb59', '#8064a2'];
+        function renderVersus(div, rows) {
+            const main = primaryKeys(div)[0];
+            const ranked = rankRows(div, rows.map(r => ({ ...r })), 'primary');
+            const order = div.rows.map(r => r.name); // 色は陣営ごとに固定
+            const total = ranked.reduce((a, r) => a + r[main], 0);
+            const cards = ranked.map(r => {
+                const color = FACTION_COLORS[order.indexOf(r.name) % FACTION_COLORS.length];
+                const win = r._rank === 1 && r[main] > 0 && ranked.filter(x => x._rank === 1).length === 1;
+                return `<div class="vs-card${win ? ' winner' : ''}" style="border-top: 3px solid ${color};">
+                    <div class="vs-name">${nameCell(div, r)}${win ? '<span class="vs-crown">👑 勝利</span>' : ''}</div>
+                    ${r.aliases.length ? `<div class="vs-alias">チーム名: ${esc(r.aliases.join(' / '))}</div>` : ''}
+                    <div class="vs-main">${fmtMetric(main, r[main])}<small>${METRICS[main].label}</small></div>
+                    <div class="vs-sub">${['wins', 'seconds', 'kills', 'score', 'games'].filter(k => k !== main).map(k => `${METRICS[k].label} ${fmtMetric(k, r[k])}`).join(' ／ ')}</div>
+                </div>`;
+            });
+            const bar = total > 0 ? `<div class="vs-bar">${ranked.map(r =>
+                `<span style="width:${(r[main] / total * 100).toFixed(1)}%; background:${FACTION_COLORS[order.indexOf(r.name) % FACTION_COLORS.length]};" title="${esc(r.name)} ${fmtMetric(main, r[main])}"></span>`).join('')}</div>` : '';
+            document.getElementById('highlight').innerHTML = `<div class="versus">${cards.join('<span class="vs-sep">VS</span>')}</div>${bar}`;
+        }
+
+        function renderRanking(div, rowsIn, q) {
+            const keys = div.scoring.type === 'points' ? ['total'] : primaryKeys(div); // 強調する列
+            const viewLabel = currentView === 'all'
+                ? (current.sessions.length > 1 ? '総合' : '')
+                : fmtDate(current.sessions[currentView].start);
+            const sortLabel = sortKey === 'primary' ? '' : `（${METRICS[sortKey].label}順）`;
+            const count = rowsIn.filter(r => !r.dq && r.games > 0).length;
+            document.getElementById('rankingTitle').textContent =
+                `${div.label}${viewLabel ? ' ' + viewLabel : ''}${sortLabel} ― ${count}${div.entity === 'team' ? (div.faction ? '陣営' : 'チーム') : '人'}`;
+            document.getElementById('divDesc').textContent = div.description || `順位：${scoringText(div)}`;
+
+            let rows = rankRows(div, rowsIn);
+            if (q) rows = rows.filter(r => r.name.toLowerCase().includes(q) || (r.aliases || []).some(a => a.toLowerCase().includes(q)));
+
+            const cols = div.scoring.type === 'points'
+                ? ['total', 'rank_pt', 'kill_pt', 'wins', 'kills', 'games']
+                : ['wins', 'seconds', 'kills', 'score', 'games'];
+            const sortable = new Set(['total', 'wins', 'seconds', 'kills', 'score', 'games']);
+            const showGroup = div.entity === 'player' && div.mode === 'TEAM';
+            const daily = currentView === 'all' && current.sessions.length > 1;
+            const main = keys[0];
+
+            const th = k => {
+                const active = (sortKey === 'primary' && k === main) || sortKey === k;
+                const cls = [sortable.has(k) ? 'sortable' : '', active ? 'sorted' : '', keys.includes(k) ? 'key-col' : ''].join(' ');
+                const click = sortable.has(k) ? ` onclick="setSort('${k === main ? 'primary' : k}')"` : '';
+                return `<th class="${cls}"${click}>${METRICS[k].label}${active ? ' ▼' : ''}</th>`;
+            };
+            let html = `<table><thead><tr>
+                <th class="col-center">順位</th>
+                <th class="col-left">${div.entity === 'team' ? (div.faction ? '陣営' : 'チーム') : 'プレイヤー'}</th>
+                ${showGroup ? '<th class="col-left">陣営</th>' : ''}
+                ${cols.map(th).join('')}
+                ${daily ? current.sessions.map((se, i) => `<th class="sess" onclick="selectView(${i})" title="${esc(sessionLabel(se))} の成績を見る">${esc(fmtDate(se.start))}</th>`).join('') : ''}
+            </tr></thead><tbody>`;
+
+            const span = 2 + (showGroup ? 1 : 0) + cols.length + (daily ? current.sessions.length : 0);
+            if (!rows.length) html += `<tr><td colspan="${span}" class="empty-msg">${q ? '該当なし' : 'まだ記録がありません'}</td></tr>`;
+            for (const r of rows) {
+                const top3 = r._rank && r._rank <= 3 && r[main] > 0;
+                const medal = top3 ? MEDALS[r._rank - 1] : '';
+                const cls = r.dq ? 'dq' : r.games === 0 ? 'nogame' : (top3 && sortKey === 'primary' ? `r${r._rank}` : '');
+                html += `<tr class="${cls}">
+                    <td class="rank">${r._rank == null ? '-' : (medal || r._rank)}</td>
+                    <td class="col-left">${nameCell(div, r)}${r.dq ? `<span class="dq-tag" title="${esc(r.dq)}">失格</span>` : ''}</td>
+                    ${showGroup ? `<td class="col-left grp">${esc(r.group || '')}</td>` : ''}
+                    ${cols.map(k => `<td class="${keys.includes(k) ? 'key-col' : (k === 'games' ? 'sub' : '')}">${fmtMetric(k, r[k])}</td>`).join('')}
+                    ${daily ? current.sessions.map((se, i) => {
+                        const d = rowFromSession(div, r, i);
+                        return `<td class="sess" title="${d.games}試合 / 1位${d.wins}回 / ${d.kills}キル">${d.games ? fmtMetric(main, d[main]) + `<span class="sd">${METRICS[main].unit}</span>` : '-'}</td>`;
+                    }).join('') : ''}
+                </tr>`;
+            }
+            html += '</tbody></table>';
+            if (daily && div.scoring.type === 'points') html += `<div class="range-sub" style="padding:4px 8px;">※ 日別ptは日ごとにキルptを計算した参考値です。総合のキルptは期間中の合計キルから計算するため、日別ptの合計とずれることがあります。</div>`;
+            document.getElementById('rankingTable').innerHTML = html;
+        }
+
+        function renderMatches(div, q) {
+            let ms = current.matches.filter(m => m.div === currentDiv && (currentView === 'all' || m.s === currentView));
+            if (q) ms = ms.filter(m => m.e.some(([n]) => n.toLowerCase().includes(q)));
+            document.getElementById('matchListSummary').textContent = `集計対象の試合（${div.label}・${ms.length}試合）`;
+            const multi = current.sessions.length > 1;
+            let html = `<table><thead><tr>
+                <th class="col-left">試合ID</th><th class="col-left">終了時刻</th>
+                <th class="col-left">結果（順位・キル）</th>
+            </tr></thead><tbody>`;
+            for (const m of ms) {
+                const entries = m.e.slice().sort((a, b) => a[1] - b[1]).map(([n, rank, k]) =>
+                    `<span class="match-entry${rank === 1 ? ' win' : ''}">${rank === 1 ? '👑' : rank + '.'} ${esc(n)} <span class="k">${k}K</span></span>`
+                ).join('');
+                html += `<tr>
+                    <td class="col-left"><a class="match-id" href="archive.html?id=${m.id}">#${m.id}</a></td>
+                    <td class="col-left">${multi ? esc(fmtDate(m.at)) + ' ' : ''}${esc(fmtTime(m.at))}${m.x > 1 ? ` <span class="mult-tag">×${m.x}</span>` : ''}</td>
+                    <td class="col-left">${entries}</td>
+                </tr>`;
+            }
+            if (!ms.length) html += `<tr><td colspan="3" class="empty-msg">該当なし</td></tr>`;
+            html += '</tbody></table>';
+            document.getElementById('matchTable').innerHTML = html;
+        }
+
+        init();
+    </script>
+</body>
+</html>
