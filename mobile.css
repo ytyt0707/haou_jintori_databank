@@ -1,0 +1,105 @@
+/* =========================================================
+   スマホ表示用の共通スタイル（全ページで読み込む）
+   方針：表の見た目・並びは今のまま。余白を詰め、それでもはみ出す表は
+         mobile.js が表ごと縮小して画面幅に収める
+   PC・タブレット幅（601px以上）には一切影響しない
+   ========================================================= */
+.nav-links a { white-space: nowrap; }
+
+@media (max-width: 600px) {
+    /* --- ヘッダー：タイトルの下に短いナビを1行で並べる。スクロールで追従させず画面を広く使う --- */
+    header { position: static; flex-direction: column; align-items: stretch; gap: 4px; padding: 6px 10px; }
+    .site-title { font-size: 1rem; }
+    .nav-links { display: flex; gap: 4px; }
+    .nav-links a { flex: 1; margin-left: 0; padding: 5px 2px; text-align: center; font-size: 0; }
+    .nav-links a::after { content: attr(data-short); font-size: 0.8rem; }
+
+    /* --- 表：余白だけ詰める（折り返しはさせず、PCと同じ1行表示のまま） --- */
+    th, td { padding-left: 5px !important; padding-right: 5px !important; }
+
+    /* --- 総合ランキング（index.html）：操作パネル --- */
+    #dataPeriodDisplay { display: block; margin: 2px 0 0 0 !important; }
+    .control-panel { margin: 6px 6px; padding: 6px; gap: 6px; }
+    .control-group { margin-left: 0 !important; flex-wrap: wrap; }
+    #searchInput { width: 100%; box-sizing: border-box; }
+    .control-panel > .control-group:first-child { flex: 1 1 100%; }
+    select.dropdown-select { max-width: 100%; }
+    #period_controls_group { flex: 1 1 100%; }
+    #period_controls_group button { white-space: nowrap; flex: 1 0 auto; padding: 5px 6px; }
+    #toggleFiltersBtn { margin-left: 0 !important; }
+    #advancedFilters .filter-grid { grid-template-columns: 1fr; }
+
+    /* --- 総合ランキング：順位列の固定幅(110px)をやめて詰める --- */
+    #tableHeadRow th:nth-child(1), #rankingBody td:nth-child(1) { width: auto !important; min-width: 0 !important; }
+    #rankingBody .badge-rank { width: auto; }
+    .table-wrapper { margin-top: 4px; }
+    .table-container { display: block; }
+    /* 各行は最大2段に：面積・キルは [最大] を下の段へ、日付は「初登場 ～」「最終活動」の2段 */
+    #rankingBody td:nth-child(6) span, #rankingBody td:nth-child(7) span { display: block; line-height: 1.1; }
+    #rankingBody td:nth-child(9) { white-space: normal; line-height: 1.15; }
+    .date-pair { white-space: nowrap; }
+    /* 名前：チーム名がある人は1段目にチーム、2段目に名前 */
+    #rankingBody td:nth-child(3) { white-space: nowrap; line-height: 1.15; }
+    #rankingBody .team-tag { display: block; font-size: 0.85em; }
+    /* 見出しも最大2段に */
+    #tableHeadRow th { white-space: normal; line-height: 1.15; vertical-align: middle; }
+    #tableHeadRow th span, #tableHeadRow th:nth-child(4), #tableHeadRow th:nth-child(5) { white-space: nowrap; }
+    #tableHeadRow th:nth-child(8) { font-size: 0; }
+    #tableHeadRow th:nth-child(8)::after { content: "キル\Aレート"; white-space: pre; font-size: 0.8rem; }
+    #tableHeadRow th:nth-child(1) { font-size: 0; }
+    #tableHeadRow th:nth-child(1)::after { content: "順位"; font-size: 0.8rem; }
+    th, td { padding-left: 3px !important; padding-right: 3px !important; }
+}
+
+/* --- 2つに分けた表（mobile.js）：スマホでは元の表を隠して分けた方を出す --- */
+.m-split-part { display: none; }
+@media (max-width: 600px) {
+    table.m-split-src { display: none !important; }
+    table.m-split-part { display: table; }
+    table.m-split-part + table.m-split-part { margin-top: 6px; }
+}
+@media (max-width: 600px) {
+    /* 分けた表の見出しは2段まで折り返してよい（数値より見出しの方が長い列が多いため） */
+    table.m-split-part thead th { white-space: normal !important; max-width: 4.5em; line-height: 1.15; }
+}
+@media (max-width: 600px) {
+    /* 表は画面幅に収めてあるので、表の下に出る横スクロールバーは消す */
+    .excel-table-wrapper { overflow-x: hidden; }
+}
+@media (max-width: 600px) {
+    /* data-m-wraphead を付けた表は、見出しを2段まで折り返してよい */
+    table[data-m-wraphead] thead th { white-space: normal !important; max-width: 4.5em; line-height: 1.15; }
+
+    /* --- プロット（plot.html）--- */
+    .table-section { overflow-x: hidden !important; }
+    .table-title { flex-wrap: wrap; }
+    .mini-tabs { display: flex; flex-wrap: wrap; gap: 3px; }
+    .mini-btn { white-space: nowrap; }
+}
+@media (max-width: 600px) {
+    .table-section div[style*="overflow-x"] { overflow-x: hidden !important; }
+}
+@media (max-width: 600px) {
+    /* --- 個人分析：縦書き「チーム戦」の右の青線。縮小しても途切れないよう、枠線ではなく内側の影で描く --- */
+    td[rowspan][style*="writing-mode"] { border-right: 1px solid var(--excel-border, #444) !important; box-shadow: inset -2px 0 0 var(--deep-blue); }
+
+    /* --- 過去試合記録：「試合ID検索」と「日付から検索補助」を横に並べる --- */
+    .sidebar-left { flex-direction: row !important; flex-wrap: wrap; }
+    .sidebar-left > * { flex: 1 1 100%; }
+    .sidebar-left > .control-block:nth-child(1),
+    .sidebar-left > .control-block:nth-child(2) { flex: 1 1 0; min-width: 0; padding: 8px; }
+    .sidebar-left > .control-block:nth-child(1) .control-title,
+    .sidebar-left > .control-block:nth-child(2) .control-title { font-size: 0.78rem; margin-bottom: 6px; white-space: nowrap; }
+    #input-match-id { min-width: 0; }
+}
+@media (max-width: 600px) {
+    /* --- 過去試合記録：2つの枠の間を詰める --- */
+    .sidebar-left { column-gap: 4px; }
+    /* iPhone(Safari)の日付欄は独自の最小幅を持っていて枠からはみ出すので、枠の幅に合わせて縮むようにする */
+    #input-match-date {
+        -webkit-appearance: none; appearance: none;
+        display: block; min-width: 0; width: 100%; max-width: 100%;
+        min-height: 2em; text-align: left;
+    }
+    #input-match-date::-webkit-date-and-time-value { text-align: left; margin: 0; }
+}

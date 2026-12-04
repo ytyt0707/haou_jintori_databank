@@ -158,15 +158,8 @@
             font-size: 0.8rem; pointer-events: none;
         }
     </style>
-    <style>
-        /* ナビが4つになったので、スマホ幅ではタイトルの下に折り返して並べる */
-        .nav-links a { white-space: nowrap; }
-        @media (max-width: 600px) {
-            header { flex-direction: column; align-items: stretch; gap: 4px; }
-            .nav-links { display: flex; flex-wrap: wrap; gap: 4px; }
-            .nav-links a { margin-left: 0; }
-        }
-    </style>
+    <link rel="stylesheet" href="mobile.css">
+    <script src="mobile.js" defer></script>
 </head>
 <body>
     <header>
@@ -175,10 +168,10 @@
             <span id="dataPeriodDisplay" style="font-size: 0.75rem; color: #888; margin-left: 10px; font-weight: normal;"></span>
         </h1>
         <div class="nav-links">
-            <a href="index.html" class="active">総合ランキング</a>
-            <a href="archive.html">過去試合記録</a>
-            <a href="plot.html">複数データプロット</a>
-            <a href="event.html">イベント</a>
+            <a href="index.html" data-short="ランキング" class="active">総合ランキング</a>
+            <a href="archive.html" data-short="試合記録">過去試合記録</a>
+            <a href="plot.html" data-short="プロット">複数データプロット</a>
+            <a href="event.html" data-short="イベント">イベント</a>
         </div>
     </header>
 
@@ -882,7 +875,7 @@
                     </td>
                     <td class="col-center">${iconContent}</td>
                     <td class="col-left player-name-format">
-                        ${teamDisplay}<a href="${analysisUrl}">${p.name}</a>
+                        ${teamDisplay ? `<span class="team-tag">${teamDisplay}</span>` : ''}<a href="${analysisUrl}">${p.name}</a>
                     </td>
                     <td>${p.matches.toLocaleString()}</td>
                     <td>${p.wins.toLocaleString()}</td>
@@ -890,7 +883,7 @@
                     <td>${p.total_kills.toLocaleString()} <span style="font-size:0.75rem; color:#777;">[${formattedMaxKills}]</span></td>
                     <td>${killRate}</td>
                     <td class="col-center" style="font-size:0.75rem; color:#888;">
-                        ${dispFirst} ～ ${dispLast}
+                        <span class="date-pair">${dispFirst} ～</span> <span class="date-pair">${dispLast}</span>
                     </td>
                 `;
                 fragment.appendChild(tr);
@@ -1013,7 +1006,7 @@
                             <span class="badge-rank" style="color:var(--deep-blue);">${displaySearchRank}</span>
                         </td>
                         <td class="col-center" style="font-size:0.85rem; color:#888;">${dispDate}</td>
-                        <td class="col-left player-name-format">${emoji || ''}${teamDisplay}<a href="${analysisUrl}">${name}</a></td>
+                        <td class="col-left player-name-format">${emoji || ''}${teamDisplay ? `<span class="team-tag">${teamDisplay}</span>` : ''}<a href="${analysisUrl}">${name}</a></td>
                         <td style="${DAILY_RECORD_HIGHLIGHT_STYLE} font-weight:bold;">${highlightValue}</td>
                         ${hide.matches ? '' : `<td>${matches.toLocaleString()}</td>`}
                         ${hide.wins ? '' : `<td>${wins.toLocaleString()}</td>`}

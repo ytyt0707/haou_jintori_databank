@@ -77,32 +77,25 @@
         
         .hidden { display: none !important; }
     </style>
-    <style>
-        /* ナビが4つになったので、スマホ幅ではタイトルの下に折り返して並べる */
-        .nav-links a { white-space: nowrap; }
-        @media (max-width: 600px) {
-            header { flex-direction: column; align-items: stretch; gap: 4px; }
-            .nav-links { display: flex; flex-wrap: wrap; gap: 4px; }
-            .nav-links a { margin-left: 0; }
-        }
-    </style>
+    <link rel="stylesheet" href="mobile.css">
+    <script src="mobile.js" defer></script>
 </head>
 <body>
 
     <header>
         <h1 class="site-title">陣取り データバンク</h1>
         <div class="nav-links">
-            <a href="index.html">総合ランキング</a>
-            <a href="archive.html">過去試合記録</a>
-            <a href="plot.html" class="active">複数データプロット</a>
-            <a href="event.html">イベント</a>
+            <a href="index.html" data-short="ランキング">総合ランキング</a>
+            <a href="archive.html" data-short="試合記録">過去試合記録</a>
+            <a href="plot.html" data-short="プロット" class="active">複数データプロット</a>
+            <a href="event.html" data-short="イベント">イベント</a>
         </div>
     </header>
 
     <div class="container">
         
         <div class="table-section">
-            <table class="excel-table">
+            <table class="excel-table" data-m-wraphead>
                 <thead>
                     <tr>
                         <th></th>
@@ -136,7 +129,7 @@
                 </div>
             </div>
             <div style="overflow-x: auto; max-width: 100%;">
-                <table class="excel-table" id="time-hourly-table">
+                <table class="excel-table" id="time-hourly-table" data-m-split="1" data-m-parts="3">
                     <thead>
                         <tr id="time-header-hours"><th class="col-left">時間</th></tr>
                         <tr id="time-header-avgs"><th class="col-left">平均人数</th></tr>
