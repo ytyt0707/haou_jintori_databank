@@ -1,0 +1,48 @@
+{
+  "round_id": 124764,
+  "game_mode": "TEAM",
+  "player_count": 4,
+  "played_at": "2026-10-24T04:19:26.0000",
+  "players": [
+    {
+      "rank_position": 1,
+      "player_name": "[アクメ] デスアクメ摩天楼",
+      "team": "アクメ",
+      "emoji": "👾",
+      "score": "44.62",
+      "kills": 1
+    },
+    {
+      "rank_position": 2,
+      "player_name": "[バモス] 反ドナル",
+      "team": "バモス",
+      "emoji": "🍟",
+      "score": "26.09",
+      "kills": 2
+    }
+  ],
+  "teams": [
+    {
+      "rank_position": 1,
+      "team_name": "アクメ",
+      "score": "44.62",
+      "kills": 1
+    },
+    {
+      "rank_position": 2,
+      "team_name": "バモス",
+      "score": "26.09",
+      "kills": 2
+    }
+  ],
+  "minimap": {
+    "bm": "eAGF0VEOxCAIBNBBuP+Zm4HSIEbKz5q8DoILqwUAi8UDgGo8p6pXUwZ0Ban2LKC6VnJvDaV+2c4J8Tsozotbtg2964acOMuPV+VXua8Px5fYKkeOZ22oqRa8Jdk5ev9k+fdIi6pn3rkh5730YJlUbhrpq7I1cPC7CcM/Ol4sZ+dY2PuLad+3qB1W0aw/ZFGMaqN+m9fDA/mACJE=",
+    "cp": {
+      "1": "#8B4513",
+      "2": "#9ca3af",
+      "3": "#a74de5",
+      "4": "#30e84d"
+    },
+    "sz": 30
+  }
+}
