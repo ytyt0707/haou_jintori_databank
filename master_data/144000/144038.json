@@ -1,0 +1,48 @@
+{
+  "round_id": 144038,
+  "game_mode": "TEAM",
+  "player_count": 4,
+  "played_at": "2026-12-06T14:04:50.0000",
+  "players": [
+    {
+      "rank_position": 1,
+      "player_name": "[🇻🇳謎の男] 謎の男",
+      "team": "🇻🇳謎の男",
+      "emoji": "😆",
+      "score": "91.00",
+      "kills": 8
+    },
+    {
+      "rank_position": 2,
+      "player_name": "[🇯🇵マウス] いただきマウス",
+      "team": "🇯🇵マウス",
+      "emoji": "🐭",
+      "score": "0.25",
+      "kills": 0
+    }
+  ],
+  "teams": [
+    {
+      "rank_position": 1,
+      "team_name": "🇻🇳謎の男",
+      "score": "91.00",
+      "kills": 8
+    },
+    {
+      "rank_position": 2,
+      "team_name": "🇯🇵マウス",
+      "score": "0.25",
+      "kills": 0
+    }
+  ],
+  "minimap": {
+    "bm": "eAHdk8EOwCAIQ4v1/795MTOGlulOu4yT+CxFDQDAHAAxg0ryqbH+H/UbfpjHoXZEZFzeOcP6C0cqhYv26Nu049KVYs1Ma8bN8RTfFkbV16AWbi9Ue1zaabuhtk32vp8FkE90OKwhIy5X3gnX",
+    "cp": {
+      "1": "#8B4513",
+      "2": "#9ca3af",
+      "3": "#e830ba",
+      "4": "#30e881"
+    },
+    "sz": 30
+  }
+}
