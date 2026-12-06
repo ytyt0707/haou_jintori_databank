@@ -1,0 +1,56 @@
+{
+  "round_id": 144240,
+  "game_mode": "TEAM",
+  "player_count": 5,
+  "played_at": "2026-12-07T00:59:47.0000",
+  "players": [
+    {
+      "rank_position": 1,
+      "player_name": "[ラー軍] ホルス神 𓅃",
+      "team": "ラー軍",
+      "emoji": "🦅",
+      "score": "34.04",
+      "kills": 17
+    },
+    {
+      "rank_position": 2,
+      "player_name": "[なきち] ネギ",
+      "team": "なきち",
+      "emoji": "🥬",
+      "score": "0.10",
+      "kills": 2
+    },
+    {
+      "rank_position": 3,
+      "player_name": "[なきち] セッチ食うぞう",
+      "team": "なきち",
+      "emoji": "🍱",
+      "score": "0.10",
+      "kills": 1
+    }
+  ],
+  "teams": [
+    {
+      "rank_position": 1,
+      "team_name": "ラー軍",
+      "score": "34.04",
+      "kills": 17
+    },
+    {
+      "rank_position": 2,
+      "team_name": "なきち",
+      "score": "0.21",
+      "kills": 3
+    }
+  ],
+  "minimap": {
+    "bm": "eAHVkVkSBCEIQwPU3P/KU2Fr6NIDtD+gzwRQ4NPLsvuIvz2LWeK6NbBxwQCPA0TqmLL2GFcC0nyJlVfMz+p8qNVxSPrYK1AWdBvn7g2z7KDhXOIR3Xhbb4rd1ICcrlrukQZPei4NQES19W8DSGKXD1dPi54bhwhofasczhctu1acp64PPloXLCn/saZqxud+NjHWs79nf5h1BCU=",
+    "cp": {
+      "1": "#8B4513",
+      "2": "#9ca3af",
+      "3": "#30e8a3",
+      "5": "#e88730"
+    },
+    "sz": 30
+  }
+}
