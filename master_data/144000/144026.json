@@ -1,0 +1,48 @@
+{
+  "round_id": 144026,
+  "game_mode": "TEAM",
+  "player_count": 4,
+  "played_at": "2026-12-06T13:25:56.0000",
+  "players": [
+    {
+      "rank_position": 1,
+      "player_name": "[なきち] ファジリア",
+      "team": "なきち",
+      "emoji": "😈",
+      "score": "21.02",
+      "kills": 7
+    },
+    {
+      "rank_position": 2,
+      "player_name": "[🇯🇵最弱] 山田太郎",
+      "team": "🇯🇵最弱",
+      "emoji": "😁",
+      "score": "18.84",
+      "kills": 2
+    }
+  ],
+  "teams": [
+    {
+      "rank_position": 1,
+      "team_name": "なきち",
+      "score": "21.02",
+      "kills": 7
+    },
+    {
+      "rank_position": 2,
+      "team_name": "🇯🇵最弱",
+      "score": "18.84",
+      "kills": 2
+    }
+  ],
+  "minimap": {
+    "bm": "eAGVkVEOxSAIBBG8/5lfdgVFiyaPn6YOs1QqcqneLwDHHXXjhIHNbO/L1FAJO3P3oBNyMCHlEZGps9WyINyM4y7e8Re1sQZsAvrhLsrsg/oK67FYiZMRbI9vxvruNzqpzeRYe+mKSGvtmyzxWwUwz404PocbDRtSBFPejv1FY24JlbhCIqKqyK4pYY1cRXZdbxd67fH0xab2A/3CBSc=",
+    "cp": {
+      "1": "#8B4513",
+      "2": "#9ca3af",
+      "3": "#59e830",
+      "4": "#30e8b4"
+    },
+    "sz": 30
+  }
+}
