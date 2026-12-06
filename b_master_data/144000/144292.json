@@ -1,0 +1,63 @@
+{
+  "round_id": 144292,
+  "game_mode": "TEAM",
+  "player_count": 5,
+  "played_at": "2026-12-06T18:48:26.000Z",
+  "players": [
+    {
+      "rank_position": 1,
+      "player_name": "[猛虎軍] ハンニバル",
+      "team": "猛虎軍",
+      "emoji": "🗡️",
+      "score": "57.33",
+      "kills": 15
+    },
+    {
+      "rank_position": 2,
+      "player_name": "[なきち] なきなき",
+      "team": "なきち",
+      "emoji": "😀",
+      "score": "2.72",
+      "kills": 1
+    },
+    {
+      "rank_position": 3,
+      "player_name": "[東卍] チー牛銀行員",
+      "team": "東卍",
+      "emoji": "👺",
+      "score": "2.70",
+      "kills": 2
+    }
+  ],
+  "teams": [
+    {
+      "rank_position": 1,
+      "team_name": "猛虎軍",
+      "score": "57.33",
+      "kills": 15
+    },
+    {
+      "rank_position": 2,
+      "team_name": "なきち",
+      "score": "2.72",
+      "kills": 1
+    },
+    {
+      "rank_position": 3,
+      "team_name": "東卍",
+      "score": "2.70",
+      "kills": 2
+    }
+  ],
+  "minimap": {
+    "bm": "eAGdkUESwzAIA6kJ//9yRwKKJrFzqE+YRQJjMwscs2sOM5ntcODVqSgp7sQM9vSXzcBUe2O45kwbQPZKZaiN3s7YsISjddIDR9pwNh1B3l6UWgpd5GJWrh6BAt6kUTZ1d6rZami7FBV/hD2x9tUSqt3jk8nb85o2bLe5T1cuRwoQkq5aXBXweaxz97VWbrUg87XOWDgCJIy4U3zBFCRVsUCzo286PGca5z+jL3E9Cvw=",
+    "cp": {
+      "1": "#8B4513",
+      "2": "#9ca3af",
+      "3": "#e830a9",
+      "4": "#e8a930",
+      "5": "#30e83c"
+    },
+    "sz": 30
+  }
+}
