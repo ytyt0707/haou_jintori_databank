@@ -1,0 +1,51 @@
+{
+  "round_id": 144250,
+  "game_mode": "TEAM",
+  "player_count": 5,
+  "played_at": "2026-12-06T16:32:15.000Z",
+  "players": [
+    {
+      "rank_position": 1,
+      "player_name": "[なきち] ハンニバル",
+      "team": "なきち",
+      "emoji": "🗡️",
+      "score": "41.68",
+      "kills": 11
+    },
+    {
+      "rank_position": 2,
+      "player_name": "[なきち] ネギ",
+      "team": "なきち",
+      "emoji": "🥬",
+      "score": "30.53",
+      "kills": 4
+    },
+    {
+      "rank_position": 3,
+      "player_name": "[なきち] セッチ食うぞう",
+      "team": "なきち",
+      "emoji": "🍱",
+      "score": "22.96",
+      "kills": 2
+    }
+  ],
+  "teams": [
+    {
+      "rank_position": 1,
+      "team_name": "なきち",
+      "score": "95.17",
+      "kills": 17
+    }
+  ],
+  "minimap": {
+    "bm": "eAF9ktlyxDAIBIkH/v+XU9Ogw7uV6EGy3AynpGKJU5l9TUWIVUpWVc2ZNlIqpCw1tsq4fuzAXwqloOMR2fICsf8sB0aKHTE2VamjjsEHndT4i5fKdCEOjHNIa70rg1iDjxydkzFe9GBL/6MoOlWpuO3INFRagaEHdtfZO/Vp6MR2S0RFdoPrriOfBxG0O0tkaN3Uni6ty3geWn3y7IqpknQX9tm1L1uIN7Lq2bSajDfeU+12XgPGJGbm9Dod5CiroJGM0eSbrkdxq/q7u7Le2iff9BXvbTUNe/+8bu9sFnDOfyx5+tOk+5ipRPwCkmMOYg==",
+    "cp": {
+      "1": "#8B4513",
+      "2": "#9ca3af",
+      "3": "#ced411",
+      "4": "#ced411",
+      "5": "#ced411"
+    },
+    "sz": 30
+  }
+}
