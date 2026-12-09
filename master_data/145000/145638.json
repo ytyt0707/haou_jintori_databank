@@ -1,0 +1,48 @@
+{
+  "round_id": 145638,
+  "game_mode": "TEAM",
+  "player_count": 4,
+  "played_at": "2026-12-10T04:33:45.0000",
+  "players": [
+    {
+      "rank_position": 1,
+      "player_name": "[ラー軍] ハトホル神",
+      "team": "ラー軍",
+      "emoji": "🐂",
+      "score": "89.25",
+      "kills": 14
+    },
+    {
+      "rank_position": 2,
+      "player_name": "[アクメ] ゲイ殺し",
+      "team": "アクメ",
+      "emoji": "🤖",
+      "score": "0.15",
+      "kills": 3
+    }
+  ],
+  "teams": [
+    {
+      "rank_position": 1,
+      "team_name": "ラー軍",
+      "score": "89.25",
+      "kills": 14
+    },
+    {
+      "rank_position": 2,
+      "team_name": "アクメ",
+      "score": "0.15",
+      "kills": 3
+    }
+  ],
+  "minimap": {
+    "bm": "eAG1j0EOACEIA8Hu/9+8ATdZD63BqBwdpkXgxLjPUnYo3Kd6L7YcdYOirYWh1KREtZC6Gi4r/Sg4ZcbqG61dDdH7l+NxO1//rERq5xmGf/zKU6oYl15VqwoE",
+    "cp": {
+      "1": "#8B4513",
+      "2": "#9ca3af",
+      "3": "#36e830",
+      "4": "#e83042"
+    },
+    "sz": 30
+  }
+}
