@@ -1,0 +1,42 @@
+{
+  "round_id": 146448,
+  "game_mode": "TEAM",
+  "player_count": 4,
+  "played_at": "2026-12-11T15:20:49.000Z",
+  "players": [
+    {
+      "rank_position": 1,
+      "player_name": "[🇬🇧珍走団] もネット",
+      "team": "🇬🇧珍走団",
+      "emoji": "🤭",
+      "score": "95.47",
+      "kills": 8
+    },
+    {
+      "rank_position": 2,
+      "player_name": "[🇬🇧珍走団] 名無しMA",
+      "team": "🇬🇧珍走団",
+      "emoji": "🐶",
+      "score": "0.12",
+      "kills": 1
+    }
+  ],
+  "teams": [
+    {
+      "rank_position": 1,
+      "team_name": "🇬🇧珍走団",
+      "score": "95.59",
+      "kills": 9
+    }
+  ],
+  "minimap": {
+    "bm": "eAHVTzESACAIUun/b+7KBllo6s6cQBQR+Lb8YXLb3vrCRTXPgbTirEfiZmHaugx2hvXxijtnpmxBjEhECBVY4qANQSZPXQpn",
+    "cp": {
+      "1": "#8B4513",
+      "2": "#9ca3af",
+      "3": "#e88730",
+      "4": "#e88730"
+    },
+    "sz": 30
+  }
+}
