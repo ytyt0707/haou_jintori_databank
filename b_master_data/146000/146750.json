@@ -1,0 +1,42 @@
+{
+  "round_id": 146750,
+  "game_mode": "TEAM",
+  "player_count": 4,
+  "played_at": "2026-12-12T07:40:07.000Z",
+  "players": [
+    {
+      "rank_position": 1,
+      "player_name": "名無しrC",
+      "team": "",
+      "emoji": "👽",
+      "score": "90.33",
+      "kills": 1
+    },
+    {
+      "rank_position": 2,
+      "player_name": "[🍂たぬき] 名無しpz",
+      "team": "🍂たぬき",
+      "emoji": "🥺",
+      "score": "0.99",
+      "kills": 0
+    }
+  ],
+  "teams": [
+    {
+      "rank_position": 1,
+      "team_name": "🍂たぬき",
+      "score": "0.99",
+      "kills": 0
+    }
+  ],
+  "minimap": {
+    "bm": "eAHlkEEOwCAIBIHd/7+5ETxQUvdsUi4i4yDB0MIqfx+Ni3Q74sUlyF0M4pLCV5x1Jh2biNgCOdSoSExy9G0QEg4vr0v+qlctoChMytAy2r9jE+eBfk4e5HkKPw==",
+    "cp": {
+      "1": "#8B4513",
+      "2": "#9ca3af",
+      "3": "#47e830",
+      "4": "#8B4513"
+    },
+    "sz": 30
+  }
+}
