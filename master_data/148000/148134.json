@@ -1,0 +1,62 @@
+{
+  "round_id": 148134,
+  "game_mode": "TEAM",
+  "player_count": 5,
+  "played_at": "2026-12-15T19:28:12.0000",
+  "players": [
+    {
+      "rank_position": 1,
+      "player_name": "[たぬ] たぬきちモドキ",
+      "team": "たぬ",
+      "emoji": "🤖",
+      "score": "25.46",
+      "kills": 2
+    },
+    {
+      "rank_position": 2,
+      "player_name": "[🇯🇵ONJ] BOT",
+      "team": "🇯🇵ONJ",
+      "emoji": "🤖",
+      "score": "9.72",
+      "kills": 3
+    },
+    {
+      "rank_position": 3,
+      "player_name": "[🍂たぬき] たぬきち",
+      "team": "🍂たぬき",
+      "emoji": "🥺",
+      "score": "8.15",
+      "kills": 8
+    }
+  ],
+  "teams": [
+    {
+      "rank_position": 1,
+      "team_name": "たぬ",
+      "score": "25.46",
+      "kills": 2
+    },
+    {
+      "rank_position": 2,
+      "team_name": "🇯🇵ONJ",
+      "score": "9.72",
+      "kills": 3
+    },
+    {
+      "rank_position": 3,
+      "team_name": "🍂たぬき",
+      "score": "8.15",
+      "kills": 8
+    }
+  ],
+  "minimap": {
+    "bm": "eAG1kEESxCAIBCkY/v/lLcgoKilzWi+SND1YmPUj83RmNqH8j3LGOqDGjuqD1vOGUPeHuuByWC0sy73hpOu66kHVtdn1m9VOAcAMsCgAbFQASQqo6htOx59zypIQpHpEP9RdKO+DJTBNdz/dwCNX9VRFGOqu7VHRfAsm1eip4GXld3nGvw7OwAjouxyzSMdnu3FxJfZC4wevNwW5",
+    "cp": {
+      "2": "#9ca3af",
+      "3": "#4d56e5",
+      "4": "#8B4513",
+      "5": "#9ca3af"
+    },
+    "sz": 30
+  }
+}
