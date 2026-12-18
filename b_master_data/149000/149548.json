@@ -1,0 +1,42 @@
+{
+  "round_id": 149548,
+  "game_mode": "TEAM",
+  "player_count": 4,
+  "played_at": "2026-12-18T14:52:53.000Z",
+  "players": [
+    {
+      "rank_position": 1,
+      "player_name": "うんこ対決",
+      "team": "",
+      "emoji": "💩",
+      "score": "19.05",
+      "kills": 3
+    },
+    {
+      "rank_position": 2,
+      "player_name": "[大友組] 水野",
+      "team": "大友組",
+      "emoji": "👿",
+      "score": "3.19",
+      "kills": 0
+    }
+  ],
+  "teams": [
+    {
+      "rank_position": 1,
+      "team_name": "大友組",
+      "score": "3.19",
+      "kills": 0
+    }
+  ],
+  "minimap": {
+    "bm": "eAHNkFkOxCAMQ53l/meuHAiEzJTvWmrl6sUORaQLgKY6E9lM9YfWqKJjhGY1ABE+Ahkg36qatqNZ8Bfv0MLV3HFZWUPTv2Wd3HrAzAxwdzeAtoiMInWawjg8FJT8RtlelFlEb+wudFVzDC26F0dJjSXa+YPOpXeaJ3v5nYWP5lLZbynm1uZ+w6Ml8Bg8az/59QDWSwMi",
+    "cp": {
+      "1": "#8B4513",
+      "2": "#9ca3af",
+      "3": "#e230e8",
+      "4": "#30e8a3"
+    },
+    "sz": 30
+  }
+}
