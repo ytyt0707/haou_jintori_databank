@@ -1,0 +1,57 @@
+{
+  "round_id": 150331,
+  "game_mode": "TEAM",
+  "player_count": 5,
+  "played_at": "2026-12-20T09:12:54.000Z",
+  "players": [
+    {
+      "rank_position": 1,
+      "player_name": "[🍂たぬき] なつき",
+      "team": "🍂たぬき",
+      "emoji": "🥺",
+      "score": "41.79",
+      "kills": 1
+    },
+    {
+      "rank_position": 2,
+      "player_name": "[🇯🇵ヴォル] マスク・ド・サム",
+      "team": "🇯🇵ヴォル",
+      "emoji": "🐬",
+      "score": "3.57",
+      "kills": 2
+    },
+    {
+      "rank_position": 3,
+      "player_name": "[🍂たぬき] 名無しGX",
+      "team": "🍂たぬき",
+      "emoji": "🥺",
+      "score": "2.92",
+      "kills": 0
+    }
+  ],
+  "teams": [
+    {
+      "rank_position": 1,
+      "team_name": "🍂たぬき",
+      "score": "44.71",
+      "kills": 1
+    },
+    {
+      "rank_position": 2,
+      "team_name": "🇯🇵ヴォル",
+      "score": "3.57",
+      "kills": 2
+    }
+  ],
+  "minimap": {
+    "bm": "eAHFkVESxCAIQ9HI/a+8EyLS2trfdToj5BGF2rt1fr3by6JO8kHLBWDEkjStZoa5RFWSNBkw3N11Qt5HuNxM0hs3lHVGPgYw1OsDSjCLOU80vAcIdfVBezA1fGsb4S3nBsFxijK65s9hRedFNxyauedpAa+HJYhd9CZdkqRba7Ni0SdurRU1vuDqoLm3whqbxfwFfH9SeUMCkHlQ8on3Te5drdztaK2i/0Q/UoUF3Q==",
+    "cp": {
+      "1": "#8B4513",
+      "2": "#9ca3af",
+      "3": "#8B4513",
+      "4": "#e87530",
+      "5": "#8B4513"
+    },
+    "sz": 30
+  }
+}

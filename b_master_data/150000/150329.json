@@ -1,0 +1,57 @@
+{
+  "round_id": 150329,
+  "game_mode": "TEAM",
+  "player_count": 5,
+  "played_at": "2026-12-20T09:06:26.000Z",
+  "players": [
+    {
+      "rank_position": 1,
+      "player_name": "[gig] 山本太郎",
+      "team": "gig",
+      "emoji": "🥺",
+      "score": "26.25",
+      "kills": 2
+    },
+    {
+      "rank_position": 2,
+      "player_name": "[🍂たぬき] なつき",
+      "team": "🍂たぬき",
+      "emoji": "🥺",
+      "score": "11.11",
+      "kills": 0
+    },
+    {
+      "rank_position": 3,
+      "player_name": "[gig] アナルマン",
+      "team": "gig",
+      "emoji": "🍑",
+      "score": "0.81",
+      "kills": 0
+    }
+  ],
+  "teams": [
+    {
+      "rank_position": 1,
+      "team_name": "gig",
+      "score": "27.07",
+      "kills": 2
+    },
+    {
+      "rank_position": 2,
+      "team_name": "🍂たぬき",
+      "score": "11.11",
+      "kills": 0
+    }
+  ],
+  "minimap": {
+    "bm": "eAGdklEOhTAIBLfQ3v/KBii6oE+Tx4+242yhEZAfhagHqhsBKUMkXydR+06ujyGiqoVvOsWiZqemqu8a8aI0p7n/SddaGGRX0Slh5WOXFUF8UcoOleSbOwZR4HLj2AIJe/Cja5e83dr1eZNObWSqeu7otLrjzbV0Cm4932hOnE1Vd9tzj9SS0415O7S/J6p3lO0FzVV/vlMP78pf6wNM9QWC",
+    "cp": {
+      "1": "#8B4513",
+      "2": "#9ca3af",
+      "3": "#ced411",
+      "4": "#ced411",
+      "5": "#8B4513"
+    },
+    "sz": 30
+  }
+}
