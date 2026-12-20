@@ -1,0 +1,114 @@
+{
+  "round_id": 150403,
+  "game_mode": "TEAM",
+  "player_count": 10,
+  "played_at": "2026-12-20T22:06:17.0000",
+  "players": [
+    {
+      "rank_position": 1,
+      "player_name": "[🍂たぬき] ラグ子",
+      "team": "🍂たぬき",
+      "emoji": "🥺",
+      "score": "49.98",
+      "kills": 8
+    },
+    {
+      "rank_position": 2,
+      "player_name": "[🍂たぬき] 鈴木",
+      "team": "🍂たぬき",
+      "emoji": "🥺",
+      "score": "11.91",
+      "kills": 3
+    },
+    {
+      "rank_position": 3,
+      "player_name": "[なきち] アイロボット",
+      "team": "なきち",
+      "emoji": "🤖",
+      "score": "2.25",
+      "kills": 2
+    },
+    {
+      "rank_position": 4,
+      "player_name": "[なきち] なきたいふーん！",
+      "team": "なきち",
+      "emoji": "🌪️",
+      "score": "1.99",
+      "kills": 5
+    },
+    {
+      "rank_position": 5,
+      "player_name": "[くん民] ジジイ",
+      "team": "くん民",
+      "emoji": "😳",
+      "score": "1.97",
+      "kills": 5
+    },
+    {
+      "rank_position": 6,
+      "player_name": "[くん民] ぽけりんBBS",
+      "team": "くん民",
+      "emoji": "🐸",
+      "score": "1.01",
+      "kills": 4
+    },
+    {
+      "rank_position": 7,
+      "player_name": "[くん民] カプテテフしこ勢",
+      "team": "くん民",
+      "emoji": "😍",
+      "score": "0.21",
+      "kills": 1
+    },
+    {
+      "rank_position": 8,
+      "player_name": "[🇯🇵ONJ] BOT🤡",
+      "team": "🇯🇵ONJ",
+      "emoji": "🤡",
+      "score": "0.08",
+      "kills": 12
+    }
+  ],
+  "teams": [
+    {
+      "rank_position": 1,
+      "team_name": "🍂たぬき",
+      "score": "61.89",
+      "kills": 11
+    },
+    {
+      "rank_position": 2,
+      "team_name": "なきち",
+      "score": "4.24",
+      "kills": 7
+    },
+    {
+      "rank_position": 3,
+      "team_name": "くん民",
+      "score": "3.20",
+      "kills": 10
+    },
+    {
+      "rank_position": 4,
+      "team_name": "🇯🇵ONJ",
+      "score": "0.08",
+      "kills": 12
+    }
+  ],
+  "minimap": {
+    "bm": "eAGdkcF2hTAIREmmlIT//+AeBjA+bTdloYbLDBBFMqwCQGVkzv6SGzVjds751bgp302z7FJWjYiYzHb+EMYhxeX7ome0sHnGNXfIn9Cs8ZswU/gPWqP9j6Kugmv9ZpH7es7N0fc+dUkTVnbvvbKC0NnhKNbaa63vbgscZGJG2pctF4Wxbq29VwjC+oJmhogwfkvpD4Cs/qJE+a3xdeTIhvALrKppnbXcU6SVGgEIBvEnVVVXBzAG8RjpzVJ1d1f3By1jUopbG9IaCUhMKZ0bhpr3oPEsad5UNOWO5Lfdz0wymh0c9AeJwRAM",
+    "cp": {
+      "1": "#8B4513",
+      "2": "#9ca3af",
+      "3": "#8B4513",
+      "4": "#9ca3af",
+      "5": "#bcd411",
+      "6": "#30e83c",
+      "7": "#8B4513",
+      "8": "#30e83c",
+      "9": "#30e83c",
+      "10": "#bcd411"
+    },
+    "sz": 30
+  }
+}
