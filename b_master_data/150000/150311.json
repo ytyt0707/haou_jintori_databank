@@ -1,0 +1,57 @@
+{
+  "round_id": 150311,
+  "game_mode": "TEAM",
+  "player_count": 5,
+  "played_at": "2026-12-20T08:08:04.000Z",
+  "players": [
+    {
+      "rank_position": 1,
+      "player_name": "[🇯🇵ONJ] 名無しjs",
+      "team": "🇯🇵ONJ",
+      "emoji": "😄",
+      "score": "88.26",
+      "kills": 6
+    },
+    {
+      "rank_position": 2,
+      "player_name": "[🍂たぬき] なつき",
+      "team": "🍂たぬき",
+      "emoji": "🥺",
+      "score": "0.50",
+      "kills": 0
+    },
+    {
+      "rank_position": 3,
+      "player_name": "[🍂たぬき] ジジイ",
+      "team": "🍂たぬき",
+      "emoji": "🥺",
+      "score": "0.14",
+      "kills": 0
+    }
+  ],
+  "teams": [
+    {
+      "rank_position": 1,
+      "team_name": "🇯🇵ONJ",
+      "score": "88.26",
+      "kills": 6
+    },
+    {
+      "rank_position": 2,
+      "team_name": "🍂たぬき",
+      "score": "0.64",
+      "kills": 0
+    }
+  ],
+  "minimap": {
+    "bm": "eAHtkEsOgDAIRCsj97+y4WMdrGk03Uq6AB4zkGKzACAePRFEKIzundpcIgCqeiqjXSgg8ZKBpamzheYXC8haeNp8btbXESGvda3ItgKvRtoepv7W+x9Y/D+Wcx4HjB0+bIWyz4d8vtKNWpsNHZiyCiU=",
+    "cp": {
+      "1": "#8B4513",
+      "2": "#9ca3af",
+      "3": "#9ca3af",
+      "4": "#8B4513",
+      "5": "#8B4513"
+    },
+    "sz": 30
+  }
+}
