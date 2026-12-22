@@ -1,0 +1,57 @@
+{
+  "round_id": 151231,
+  "game_mode": "TEAM",
+  "player_count": 5,
+  "played_at": "2026-12-22T09:52:20.000Z",
+  "players": [
+    {
+      "rank_position": 1,
+      "player_name": "[なきち] ジジイ",
+      "team": "なきち",
+      "emoji": "😳",
+      "score": "36.86",
+      "kills": 3
+    },
+    {
+      "rank_position": 2,
+      "player_name": "[なきち] 最弱王ですぅぅぅ",
+      "team": "なきち",
+      "emoji": "👾",
+      "score": "27.55",
+      "kills": 2
+    },
+    {
+      "rank_position": 3,
+      "player_name": "[🍂たぬき] たぬきき",
+      "team": "🍂たぬき",
+      "emoji": "🥺",
+      "score": "2.15",
+      "kills": 3
+    }
+  ],
+  "teams": [
+    {
+      "rank_position": 1,
+      "team_name": "なきち",
+      "score": "64.40",
+      "kills": 5
+    },
+    {
+      "rank_position": 2,
+      "team_name": "🍂たぬき",
+      "score": "2.15",
+      "kills": 3
+    }
+  ],
+  "minimap": {
+    "bm": "eAF9kUESwCAIA0OR/3+5oxAE65QLlDUBLcxgEfIJkpk31FWqVGoi64iq0/nZY4o0cWfLHE4hkhv5qRFSYDJ06mspMm7OCbvWDFKUh7MZGuzasT29anN/6XA6Ivcbsct8oWMF5++5sw045QInDRziD1347hy+uVdqN1jV8Rr/1KxwxNLpbA2fV0LV0qb8JLZKLs6ly7L8f7ZKBvA8blC6LIGHo9kqmS+KfqE48QI88AsQ",
+    "cp": {
+      "1": "#8B4513",
+      "2": "#9ca3af",
+      "3": "#8B4513",
+      "4": "#aad411",
+      "5": "#aad411"
+    },
+    "sz": 30
+  }
+}
