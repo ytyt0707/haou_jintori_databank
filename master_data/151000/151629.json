@@ -1,0 +1,48 @@
+{
+  "round_id": 151629,
+  "game_mode": "TEAM",
+  "player_count": 4,
+  "played_at": "2026-12-23T16:23:15.0000",
+  "players": [
+    {
+      "rank_position": 1,
+      "player_name": "[猛虎軍] キー太専",
+      "team": "猛虎軍",
+      "emoji": "🐯",
+      "score": "70.45",
+      "kills": 6
+    },
+    {
+      "rank_position": 2,
+      "player_name": "[なきち] 最弱王ですぅぅぅ",
+      "team": "なきち",
+      "emoji": "👾",
+      "score": "0.43",
+      "kills": 2
+    }
+  ],
+  "teams": [
+    {
+      "rank_position": 1,
+      "team_name": "猛虎軍",
+      "score": "70.45",
+      "kills": 6
+    },
+    {
+      "rank_position": 2,
+      "team_name": "なきち",
+      "score": "0.43",
+      "kills": 2
+    }
+  ],
+  "minimap": {
+    "bm": "eAGlkVEOwCAIQ2nd/c+8FHSoQX9GMsN8ozQdAKCpzM/lMMGgy31/+Usrzbirtw6HsnWdvWD3fJz+T22Y3AyGMjDj7CuaAjDAYAdpi2KNP5jLUrg5JQ/SffauTE562dIo1zVspOgOZVFP0CWqFO6mDr9YlCTw5ER2ioiqp8IeYGA5WwMbWTjfjUeOvlk8F3oXo/0k+8cTegFf2AhR",
+    "cp": {
+      "1": "#8B4513",
+      "2": "#9ca3af",
+      "3": "#36e830",
+      "4": "#aad411"
+    },
+    "sz": 30
+  }
+}
