@@ -1,0 +1,42 @@
+{
+  "round_id": 152173,
+  "game_mode": "TEAM",
+  "player_count": 4,
+  "played_at": "2026-12-24T12:54:43.000Z",
+  "players": [
+    {
+      "rank_position": 1,
+      "player_name": "サンタクロース",
+      "team": "",
+      "emoji": "🤡",
+      "score": "31.44",
+      "kills": 2
+    },
+    {
+      "rank_position": 2,
+      "player_name": "[🇯🇵ONJ] 正面衝突狙う",
+      "team": "🇯🇵ONJ",
+      "emoji": "😈",
+      "score": "0.86",
+      "kills": 1
+    }
+  ],
+  "teams": [
+    {
+      "rank_position": 1,
+      "team_name": "🇯🇵ONJ",
+      "score": "0.86",
+      "kills": 1
+    }
+  ],
+  "minimap": {
+    "bm": "eAGFk+sWwyAIg7ns/Z95B0IwrjubP9rqRwKijYjIzAjjcHd+WuYrM3PnZi74QQuuOF+thbjsFdrQ4yxKs0BVpJcS9KrX3TatxbWbzireBY8WRR37psASRG9QAVXfbli0qLsDmfpBW1vNrf72CXwaD0yLqvkPvQMoze6ksrI5tI1p3ctKK2uP1fym65vIO8lPPgawKrhzlW+bPtcdCMkIPr0K3kqqhMoRf6Gr3F1NEJzpW+ej6pngaPEkPqFKqZ61+ze6At/rcwS1",
+    "cp": {
+      "1": "#8B4513",
+      "2": "#9ca3af",
+      "3": "#30e8e8",
+      "4": "#9ca3af"
+    },
+    "sz": 30
+  }
+}
