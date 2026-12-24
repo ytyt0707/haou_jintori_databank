@@ -1,0 +1,72 @@
+{
+  "round_id": 152005,
+  "game_mode": "TEAM",
+  "player_count": 6,
+  "played_at": "2026-12-24T12:49:59.0000",
+  "players": [
+    {
+      "rank_position": 1,
+      "player_name": "[🇯🇵最弱] 山田太郎",
+      "team": "🇯🇵最弱",
+      "emoji": "😁",
+      "score": "41.92",
+      "kills": 4
+    },
+    {
+      "rank_position": 2,
+      "player_name": "[なきち] セッチ食うぞう",
+      "team": "なきち",
+      "emoji": "🍱",
+      "score": "11.72",
+      "kills": 4
+    },
+    {
+      "rank_position": 3,
+      "player_name": "[🇯🇵ONJ] 正面衝突狙う",
+      "team": "🇯🇵ONJ",
+      "emoji": "😈",
+      "score": "9.81",
+      "kills": 4
+    },
+    {
+      "rank_position": 4,
+      "player_name": "[🇯🇵ONJ] 特技／正面衝突",
+      "team": "🇯🇵ONJ",
+      "emoji": "😈",
+      "score": "9.57",
+      "kills": 0
+    }
+  ],
+  "teams": [
+    {
+      "rank_position": 1,
+      "team_name": "🇯🇵最弱",
+      "score": "41.92",
+      "kills": 4
+    },
+    {
+      "rank_position": 2,
+      "team_name": "🇯🇵ONJ",
+      "score": "19.38",
+      "kills": 4
+    },
+    {
+      "rank_position": 3,
+      "team_name": "なきち",
+      "score": "11.72",
+      "kills": 4
+    }
+  ],
+  "minimap": {
+    "bm": "eAGlkUkWwzAIQ+Uw3P/IfRLGsV/TdlEWzvANCAE8hLsDDgcwxjgv+B2/KL7msvSsbcYed2E2BgRNccBJx8BkB60Plq7UCxHhrsM9qsvApKEgDR5TA2DJ7Ii46obOVpiZjT/Qg4MKOhedbAaq4jCxBkDjTJMowcZF01hCE9VmyjfslMpV+k4VNuUKlovLczYWzAgNfmyEdhFHRtkS+744rViYuYTdE7mLsmUSOt1oM3zSzLmecmOJUi4XwXkVe1t3bYH8kbI4b0zI2v2qp1xcf3bJ62e/yOj+eHv+S1+W/Qs5",
+    "cp": {
+      "1": "#8B4513",
+      "2": "#9ca3af",
+      "3": "#9ca3af",
+      "4": "#ced411",
+      "5": "#30d7e8",
+      "6": "#9ca3af"
+    },
+    "sz": 30
+  }
+}

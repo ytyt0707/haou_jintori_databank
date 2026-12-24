@@ -1,0 +1,63 @@
+{
+  "round_id": 152007,
+  "game_mode": "TEAM",
+  "player_count": 5,
+  "played_at": "2026-12-24T03:56:29.000Z",
+  "players": [
+    {
+      "rank_position": 1,
+      "player_name": "[🇯🇵ONJ] 正面衝突狙う",
+      "team": "🇯🇵ONJ",
+      "emoji": "😈",
+      "score": "16.00",
+      "kills": 6
+    },
+    {
+      "rank_position": 2,
+      "player_name": "[なきち] セッチ食うぞう",
+      "team": "なきち",
+      "emoji": "🍱",
+      "score": "7.56",
+      "kills": 5
+    },
+    {
+      "rank_position": 3,
+      "player_name": "[🍂たぬき] 特技／正面衝突",
+      "team": "🍂たぬき",
+      "emoji": "🥺",
+      "score": "4.48",
+      "kills": 1
+    }
+  ],
+  "teams": [
+    {
+      "rank_position": 1,
+      "team_name": "🇯🇵ONJ",
+      "score": "16.00",
+      "kills": 6
+    },
+    {
+      "rank_position": 2,
+      "team_name": "なきち",
+      "score": "7.56",
+      "kills": 5
+    },
+    {
+      "rank_position": 3,
+      "team_name": "🍂たぬき",
+      "score": "4.48",
+      "kills": 1
+    }
+  ],
+  "minimap": {
+    "bm": "eAHt0OEOgCAIBOBL4P1fuR2IYLX+t+XWdH4dKgBUVaGcjEupgUDuqsXAGGP+QPXEQrNSASx0Js1atikA8+8hS8gh7eConKIAJG+1Kqdyvj0p8dhQ4sGJe1Ko7FLjquvqnSy+6HuWpSvabhznAl07t9C//GQHTp1HA84=",
+    "cp": {
+      "1": "#8B4513",
+      "2": "#9ca3af",
+      "3": "#9ca3af",
+      "4": "#3081e8",
+      "5": "#8B4513"
+    },
+    "sz": 30
+  }
+}
