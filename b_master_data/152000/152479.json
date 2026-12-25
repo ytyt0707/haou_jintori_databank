@@ -1,0 +1,62 @@
+{
+  "round_id": 152479,
+  "game_mode": "TEAM",
+  "player_count": 5,
+  "played_at": "2026-12-25T05:27:57.000Z",
+  "players": [
+    {
+      "rank_position": 1,
+      "player_name": "[マウス] いただきマウス",
+      "team": "マウス",
+      "emoji": "🐭",
+      "score": "43.53",
+      "kills": 1
+    },
+    {
+      "rank_position": 2,
+      "player_name": "[🍂たぬき] BOT",
+      "team": "🍂たぬき",
+      "emoji": "🥺",
+      "score": "27.01",
+      "kills": 5
+    },
+    {
+      "rank_position": 3,
+      "player_name": "[🇯🇵ONJ] 正面衝突狙う",
+      "team": "🇯🇵ONJ",
+      "emoji": "😈",
+      "score": "0.00",
+      "kills": 4
+    }
+  ],
+  "teams": [
+    {
+      "rank_position": 1,
+      "team_name": "マウス",
+      "score": "43.53",
+      "kills": 1
+    },
+    {
+      "rank_position": 2,
+      "team_name": "🍂たぬき",
+      "score": "27.01",
+      "kills": 5
+    },
+    {
+      "rank_position": 3,
+      "team_name": "🇯🇵ONJ",
+      "score": "0.00",
+      "kills": 4
+    }
+  ],
+  "minimap": {
+    "bm": "eAGlkVEOBCEIQyuR+195U4SOiYy7yfoD8mhhHACDZ7YHN2pI3EqTzt456JwvdNCZtBUTBu3mjtL6nRKfLWntcZZBrsAQFFjUl3poy6RAfBsA2buk6kkTLuHuKptRXAMqFg5aRcWiMDNTtRLRxncbzLaSKP6qlWBLWkPxbpogn+O5HNl/9LDbCtex37e6LL295POzVfwAjlwLzQ==",
+    "cp": {
+      "1": "#8B4513",
+      "2": "#9ca3af",
+      "4": "#8B4513",
+      "5": "#c030e8"
+    },
+    "sz": 30
+  }
+}
