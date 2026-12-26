@@ -1,0 +1,48 @@
+{
+  "round_id": 153125,
+  "game_mode": "TEAM",
+  "player_count": 4,
+  "played_at": "2026-12-27T01:22:25.0000",
+  "players": [
+    {
+      "rank_position": 1,
+      "player_name": "[ラー軍] ハトホル神",
+      "team": "ラー軍",
+      "emoji": "🐂",
+      "score": "55.43",
+      "kills": 12
+    },
+    {
+      "rank_position": 2,
+      "player_name": "[マウス] いただきマウス",
+      "team": "マウス",
+      "emoji": "🐭",
+      "score": "8.26",
+      "kills": 0
+    }
+  ],
+  "teams": [
+    {
+      "rank_position": 1,
+      "team_name": "ラー軍",
+      "score": "55.43",
+      "kills": 12
+    },
+    {
+      "rank_position": 2,
+      "team_name": "マウス",
+      "score": "8.26",
+      "kills": 0
+    }
+  ],
+  "minimap": {
+    "bm": "eAGlkksSxCAIRIl4/zNPNd9GU9lMFtHwaBqMIiKi40GEnsFUldBUWhmmp3JILwhaGTdVlfJ+o4i5+T/Uj2LOFfVQPE1eLL6pDecdHtrn6fD1K8BsrFgPLdPoee+9Oau6Rh3Awe3EYQBJ0E4Yx9A06hdF10Tdn6iqLk7wiWDtja612h67uENFgc3AIjmRY3+D+i60uElq1wnhhFnZz/kslFJv3WimNGLpiOZH9U9myXgl/ANpPQc1",
+    "cp": {
+      "1": "#8B4513",
+      "2": "#9ca3af",
+      "3": "#73d411",
+      "4": "#30e85e"
+    },
+    "sz": 30
+  }
+}
