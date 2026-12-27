@@ -1,0 +1,48 @@
+{
+  "round_id": 153487,
+  "game_mode": "TEAM",
+  "player_count": 4,
+  "played_at": "2026-12-27T11:56:11.000Z",
+  "players": [
+    {
+      "rank_position": 1,
+      "player_name": "[マウス] いただきマウス",
+      "team": "マウス",
+      "emoji": "🐭",
+      "score": "41.49",
+      "kills": 3
+    },
+    {
+      "rank_position": 2,
+      "player_name": "[けんた] けんた",
+      "team": "けんた",
+      "emoji": "🙄",
+      "score": "0.91",
+      "kills": 1
+    }
+  ],
+  "teams": [
+    {
+      "rank_position": 1,
+      "team_name": "マウス",
+      "score": "41.49",
+      "kills": 3
+    },
+    {
+      "rank_position": 2,
+      "team_name": "けんた",
+      "score": "0.91",
+      "kills": 1
+    }
+  ],
+  "minimap": {
+    "bm": "eAGtkUsSwzAIQ2Xw/c/cET9D43RVFjbDs0AkwIjVwoFaeG5wxxMrOeUJLzvtUgVxihawBvUOgQMBpqnmKXbhhWIf5ZRyMK3dpUrwTuk77bJBGYpk7Wr7pGv/oNzoXWv7NtznPr6FOE1zX40BEWhZ70NVCaUYf+IJVUIZeyW1l0Fzbnj0btaY6u68csTcO6UJiaVKcpJh6JQjMxpLssQRNSbt+13runRCrpGVepiFf98fXKkFEA==",
+    "cp": {
+      "1": "#8B4513",
+      "2": "#9ca3af",
+      "3": "#a74de5",
+      "4": "#ced411"
+    },
+    "sz": 30
+  }
+}
