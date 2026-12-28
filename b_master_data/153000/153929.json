@@ -1,0 +1,48 @@
+{
+  "round_id": 153929,
+  "game_mode": "TEAM",
+  "player_count": 4,
+  "played_at": "2026-12-28T11:49:44.000Z",
+  "players": [
+    {
+      "rank_position": 1,
+      "player_name": "[ミサル] ミサイル練習中",
+      "team": "ミサル",
+      "emoji": "💩",
+      "score": "54.12",
+      "kills": 15
+    },
+    {
+      "rank_position": 2,
+      "player_name": "[自由派] ┗ハジハジ┛",
+      "team": "自由派",
+      "emoji": "😎",
+      "score": "0.13",
+      "kills": 1
+    }
+  ],
+  "teams": [
+    {
+      "rank_position": 1,
+      "team_name": "ミサル",
+      "score": "54.12",
+      "kills": 15
+    },
+    {
+      "rank_position": 2,
+      "team_name": "自由派",
+      "score": "0.13",
+      "kills": 1
+    }
+  ],
+  "minimap": {
+    "bm": "eAGdkkcWAyEMQ43j+585T3JlCLMIC4q/ZUQxMzMxEcEE42yMjQ5pzQfgFDVI2T8p1g+t79mJhemp4zFLfAAPBP6LhrOLNo/1iq+w1XHJeyZsqyoc7ICrQS8Y2pv9D0pfKVQab/Zja6NYNb/GnkLTmvQwr2z4Wn38LuBUQM9Xw20oCwbDkFo49k0HzBocofYffWbAdEVz6wqgdjV3ttaqyMS0IyLvdEj30nVsZnwBa18H8g==",
+    "cp": {
+      "1": "#8B4513",
+      "2": "#9ca3af",
+      "3": "#e830dd",
+      "4": "#e83042"
+    },
+    "sz": 30
+  }
+}
