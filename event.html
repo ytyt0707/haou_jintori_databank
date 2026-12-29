@@ -272,6 +272,7 @@
             total:   { label: '合計pt', unit: 'pt' },
             rank_pt: { label: '1位pt', unit: 'pt' },
             kill_pt: { label: 'キルpt', unit: 'pt' },
+            bonus_pt: { label: '大将pt', unit: 'pt' },
             wins:    { label: '1位', unit: '回' },
             seconds: { label: '2位', unit: '回' },
             kills:   { label: 'キル', unit: 'キル' },
@@ -315,7 +316,12 @@
             return div.scoring.type === 'points' ? ['total', 'rank_pt', 'kills'] : div.scoring.keys;
         }
         function scoringText(div) {
-            if (div.scoring.type === 'points') return `1位 ${div.scoring.win_pt}pt ／ ${div.scoring.kills_per_pt}キル 1pt`;
+            if (div.scoring.type === 'points') {
+                const sc = div.scoring, parts = [`1位 ${sc.win_pt}pt`];
+                if (sc.kills_per_pt) parts.push(`${sc.kills_per_pt}キル 1pt`);
+                if (sc.leader_bonus) parts.push(`大将が${sc.leader_bonus.min_kills}キル以上＆${sc.leader_bonus.max_rank}位以内 ${sc.leader_bonus.pt}pt`);
+                return parts.join(' ／ ');
+            }
             return div.scoring.keys.map(k => METRICS[k].label.replace('%', '面積')).join(' → ') + ' の順で比較';
         }
 
@@ -446,13 +452,14 @@
 
         // 1開催日ぶんの成績から行を作る
         function rowFromSession(div, r, i) {
-            const [games, kills, wins, seconds, score] = r.sessions[i];
-            const row = { ...r, games, kills, wins, seconds, score };
+            const [games, kills, wins, seconds, score, bonus = 0] = r.sessions[i];
+            const row = { ...r, games, kills, wins, seconds, score, bonus_count: bonus };
             if (div.scoring.type === 'points') {
-                const mult = current.sessions[i].multiplier || 1;
-                row.rank_pt = wins * mult * div.scoring.win_pt;
-                row.kill_pt = Math.floor(kills * mult / div.scoring.kills_per_pt);
-                row.total = row.rank_pt + row.kill_pt;
+                const sc = div.scoring, mult = current.sessions[i].multiplier || 1;
+                row.rank_pt = wins * mult * sc.win_pt;
+                row.kill_pt = sc.kills_per_pt ? Math.floor(kills * mult / sc.kills_per_pt) : 0;
+                row.bonus_pt = sc.leader_bonus ? bonus * mult * sc.leader_bonus.pt : 0;
+                row.total = row.rank_pt + row.kill_pt + row.bonus_pt;
             }
             return row;
         }
@@ -525,7 +532,7 @@
                     <div class="vs-name">${nameCell(div, r)}${win ? '<span class="vs-crown">👑 勝利</span>' : ''}</div>
                     ${r.aliases.length ? `<div class="vs-alias">チーム名: ${esc(r.aliases.join(' / '))}</div>` : ''}
                     <div class="vs-main">${fmtMetric(main, r[main])}<small>${METRICS[main].label}</small></div>
-                    <div class="vs-sub">${['wins', 'seconds', 'kills', 'score', 'games'].filter(k => k !== main).map(k => `${METRICS[k].label} ${fmtMetric(k, r[k])}`).join(' ／ ')}</div>
+                    <div class="vs-sub">${[...(div.scoring.leader_bonus ? ['rank_pt', 'bonus_pt'] : []), 'wins', 'seconds', 'kills', 'score', 'games'].filter(k => k !== main).map(k => `${METRICS[k].label} ${fmtMetric(k, r[k])}`).join(' ／ ')}</div>
                 </div>`;
             });
             const bar = total > 0 ? `<div class="vs-bar">${ranked.map(r =>
@@ -548,7 +555,7 @@
             if (q) rows = rows.filter(r => r.name.toLowerCase().includes(q) || (r.aliases || []).some(a => a.toLowerCase().includes(q)));
 
             const cols = div.scoring.type === 'points'
-                ? ['total', 'rank_pt', 'kill_pt', 'wins', 'kills', 'games']
+                ? ['total', 'rank_pt', ...(div.scoring.kills_per_pt ? ['kill_pt'] : []), ...(div.scoring.leader_bonus ? ['bonus_pt'] : []), 'wins', 'kills', 'games']
                 : ['wins', 'seconds', 'kills', 'score', 'games'];
             const sortable = new Set(['total', 'wins', 'seconds', 'kills', 'score', 'games']);
             const showGroup = div.entity === 'player' && div.mode === 'TEAM';
@@ -587,7 +594,7 @@
                 </tr>`;
             }
             html += '</tbody></table>';
-            if (daily && div.scoring.type === 'points') html += `<div class="range-sub" style="padding:4px 8px;">※ 日別ptは日ごとにキルptを計算した参考値です。総合のキルptは期間中の合計キルから計算するため、日別ptの合計とずれることがあります。</div>`;
+            if (daily && div.scoring.type === 'points' && div.scoring.kills_per_pt) html += `<div class="range-sub" style="padding:4px 8px;">※ 日別ptは日ごとにキルptを計算した参考値です。総合のキルptは期間中の合計キルから計算するため、日別ptの合計とずれることがあります。</div>`;
             document.getElementById('rankingTable').innerHTML = html;
         }
 
@@ -601,8 +608,8 @@
                 <th class="col-left">結果（順位・キル）</th>
             </tr></thead><tbody>`;
             for (const m of ms) {
-                const entries = m.e.slice().sort((a, b) => a[1] - b[1]).map(([n, rank, k]) =>
-                    `<span class="match-entry${rank === 1 ? ' win' : ''}">${rank === 1 ? '👑' : rank + '.'} ${esc(n)} <span class="k">${k}K</span></span>`
+                const entries = m.e.slice().sort((a, b) => a[1] - b[1]).map(([n, rank, k, lb]) =>
+                    `<span class="match-entry${rank === 1 ? ' win' : ''}">${rank === 1 ? '👑' : rank + '.'} ${esc(n)} <span class="k">${k}K</span>${lb ? ' <span class="k" title="大将ボーナス達成">⭐大将</span>' : ''}</span>`
                 ).join('');
                 html += `<tr>
                     <td class="col-left"><a class="match-id" href="archive.html?id=${m.id}">#${m.id}</a></td>
