@@ -1,0 +1,51 @@
+{
+  "round_id": 154697,
+  "game_mode": "TEAM",
+  "player_count": 5,
+  "played_at": "2026-12-30T05:20:36.000Z",
+  "players": [
+    {
+      "rank_position": 1,
+      "player_name": "不殺の誓い",
+      "team": "",
+      "emoji": "🕊️",
+      "score": "0.24",
+      "kills": 1
+    },
+    {
+      "rank_position": 2,
+      "player_name": "名無しCD",
+      "team": "",
+      "emoji": "😎",
+      "score": "0.14",
+      "kills": 11
+    },
+    {
+      "rank_position": 3,
+      "player_name": "[魔神] 名無しwb",
+      "team": "魔神",
+      "emoji": "😂",
+      "score": "0.14",
+      "kills": 5
+    }
+  ],
+  "teams": [
+    {
+      "rank_position": 1,
+      "team_name": "魔神",
+      "score": "0.14",
+      "kills": 5
+    }
+  ],
+  "minimap": {
+    "bm": "eAFtkFkWQzEIQsG2+99yDzjEN+QnxgsOieiDl9Ms77vgSWNJnnRBXKlfC1+pwWfh7d7pjseOHGiPhWMuOduWd5knScTy3yhJZUacuJ/0CeBXGeOmgM35VIkHJVkbPCmYftt6qVMaAD2Xp8uxzphAkMG0qa/qy1ySmUTEUJraM0I7u9WW77h2srP/Ow3TK0fqvWbAi6XFo50ao1fGDwf9D9ug2D5ogzrfyZ61vKn5Vzg9MlXUnarEyXaUQN+0LA3d+xXgD2I8AxE=",
+    "cp": {
+      "1": "#8B4513",
+      "2": "#9ca3af",
+      "3": "#e86430",
+      "4": "#30e83c",
+      "5": "#7c4de5"
+    },
+    "sz": 30
+  }
+}
