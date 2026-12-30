@@ -1,0 +1,57 @@
+{
+  "round_id": 154629,
+  "game_mode": "TEAM",
+  "player_count": 5,
+  "played_at": "2026-12-30T10:39:59.0000",
+  "players": [
+    {
+      "rank_position": 1,
+      "player_name": "[🇯🇵白組] いただきマウス",
+      "team": "🇯🇵白組",
+      "emoji": "🐭",
+      "score": "45.62",
+      "kills": 6
+    },
+    {
+      "rank_position": 2,
+      "player_name": "不殺の誓い",
+      "team": "",
+      "emoji": "🕊️",
+      "score": "2.42",
+      "kills": 0
+    },
+    {
+      "rank_position": 3,
+      "player_name": "[キル練] 付け焼き刃",
+      "team": "キル練",
+      "emoji": "☄️",
+      "score": "0.14",
+      "kills": 5
+    }
+  ],
+  "teams": [
+    {
+      "rank_position": 1,
+      "team_name": "🇯🇵白組",
+      "score": "45.62",
+      "kills": 6
+    },
+    {
+      "rank_position": 2,
+      "team_name": "キル練",
+      "score": "0.14",
+      "kills": 5
+    }
+  ],
+  "minimap": {
+    "bm": "eAF1kgEOxSAIQ4E/7n/lnwJzRdQsmfJaqm6qonIdinGgXrUjXEzF/VXuTeD0HDvCOqw3rFrOeIlLC+kUEg5QVf+xveHpZXOLzexsHT160y83NzCpi+OJgAOtEgLuFO5JqYSp2ZRkhYQHCdMZM2iTCGUGaMfoFPfAZjHztNeH40OiZGZFXsG6xgOMjS697ebt/6jWz9d5WdG7Fk+O3HnVFpSXkpOmk/4B4DYIvw==",
+    "cp": {
+      "1": "#8B4513",
+      "2": "#9ca3af",
+      "3": "#30e881",
+      "4": "#30e8e8",
+      "5": "#e83087"
+    },
+    "sz": 30
+  }
+}
