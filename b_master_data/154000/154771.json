@@ -1,0 +1,71 @@
+{
+  "round_id": 154771,
+  "game_mode": "TEAM",
+  "player_count": 6,
+  "played_at": "2026-12-30T09:20:35.000Z",
+  "players": [
+    {
+      "rank_position": 1,
+      "player_name": "不殺の誓い",
+      "team": "",
+      "emoji": "🕊️",
+      "score": "12.62",
+      "kills": 1
+    },
+    {
+      "rank_position": 2,
+      "player_name": "[🇨🇳たぬき] 名無しAu",
+      "team": "🇨🇳たぬき",
+      "emoji": "🐶",
+      "score": "10.93",
+      "kills": 11
+    },
+    {
+      "rank_position": 3,
+      "player_name": "[浪人] 陣取り浪",
+      "team": "浪人",
+      "emoji": "💯",
+      "score": "0.12",
+      "kills": 10
+    },
+    {
+      "rank_position": 4,
+      "player_name": "[🇰🇷たぬき] あいもん",
+      "team": "🇰🇷たぬき",
+      "emoji": "😀",
+      "score": "0.00",
+      "kills": 1
+    }
+  ],
+  "teams": [
+    {
+      "rank_position": 1,
+      "team_name": "🇨🇳たぬき",
+      "score": "10.93",
+      "kills": 11
+    },
+    {
+      "rank_position": 2,
+      "team_name": "浪人",
+      "score": "0.12",
+      "kills": 10
+    },
+    {
+      "rank_position": 3,
+      "team_name": "🇰🇷たぬき",
+      "score": "0.00",
+      "kills": 1
+    }
+  ],
+  "minimap": {
+    "bm": "eAGl0OEOgCAIBODDae//yA0EhQauFX/KPu/KgN9DlFcQ0UVUKZh48rBxoZMrhHCtzAfFWQEJN23ovccu1qbaeSK7VarWi0xXl2BRrfZUPbSp+w7MHybHMl5vUpTtC71a0cZM53FkjwXCdaXDU7eoo26Tux3JbE5wvNQsurMf9AavPwQu",
+    "cp": {
+      "1": "#8B4513",
+      "2": "#9ca3af",
+      "4": "#ced411",
+      "5": "#e830dd",
+      "6": "#4d81e5"
+    },
+    "sz": 30
+  }
+}

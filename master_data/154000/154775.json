@@ -1,0 +1,57 @@
+{
+  "round_id": 154775,
+  "game_mode": "TEAM",
+  "player_count": 5,
+  "played_at": "2026-12-30T18:33:34.0000",
+  "players": [
+    {
+      "rank_position": 1,
+      "player_name": "[浪人] 陣取り浪",
+      "team": "浪人",
+      "emoji": "💯",
+      "score": "45.53",
+      "kills": 5
+    },
+    {
+      "rank_position": 2,
+      "player_name": "[🇧🇷たぬき] 名無しLK",
+      "team": "🇧🇷たぬき",
+      "emoji": "💃",
+      "score": "3.32",
+      "kills": 5
+    },
+    {
+      "rank_position": 3,
+      "player_name": "[浪人] 名無しE8",
+      "team": "浪人",
+      "emoji": "😴",
+      "score": "0.18",
+      "kills": 2
+    }
+  ],
+  "teams": [
+    {
+      "rank_position": 1,
+      "team_name": "浪人",
+      "score": "45.71",
+      "kills": 7
+    },
+    {
+      "rank_position": 2,
+      "team_name": "🇧🇷たぬき",
+      "score": "3.32",
+      "kills": 5
+    }
+  ],
+  "minimap": {
+    "bm": "eAGVk9sShCAMQ0OL///LO70SEXd2+4CFQ2KLCESoqlpmw8jAcKaA0YgxxuKBTZk0xLGhfUkOtzT7oDaWcxbg4qYErb7plSUNtvRZ+Y2ynpx5ec4Z06pqg45FvlNURySeFqoqInmS3OwV1OCBqpa0teQcKcTD+72OFJAXqpCZB8VFlQvwK32q29aTcqznP3R92lDftUl705HWa/1u045ef3PmvkhnqUliycU79V+o+UaP0w+u7gW0",
+    "cp": {
+      "1": "#8B4513",
+      "2": "#9ca3af",
+      "3": "#30e8b4",
+      "4": "#85d411",
+      "5": "#30e8b4"
+    },
+    "sz": 30
+  }
+}
