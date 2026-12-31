@@ -1,0 +1,96 @@
+{
+  "round_id": 155237,
+  "game_mode": "TEAM",
+  "player_count": 8,
+  "played_at": "2026-12-31T10:31:43.000Z",
+  "players": [
+    {
+      "rank_position": 1,
+      "player_name": "[魔神] 山神",
+      "team": "魔神",
+      "emoji": "🐲",
+      "score": "46.89",
+      "kills": 7
+    },
+    {
+      "rank_position": 2,
+      "player_name": "[魔神] 名無しJY",
+      "team": "魔神",
+      "emoji": "👿",
+      "score": "12.08",
+      "kills": 17
+    },
+    {
+      "rank_position": 3,
+      "player_name": "[浪人生] 東進ハイスクール",
+      "team": "浪人生",
+      "emoji": "💮",
+      "score": "5.24",
+      "kills": 7
+    },
+    {
+      "rank_position": 4,
+      "player_name": "[魔神] 名無しZO",
+      "team": "魔神",
+      "emoji": "👿",
+      "score": "1.72",
+      "kills": 9
+    },
+    {
+      "rank_position": 5,
+      "player_name": "[くん民] カプテテフしこ勢",
+      "team": "くん民",
+      "emoji": "😍",
+      "score": "0.28",
+      "kills": 4
+    },
+    {
+      "rank_position": 6,
+      "player_name": "[けんた] けんた",
+      "team": "けんた",
+      "emoji": "🙄",
+      "score": "0.11",
+      "kills": 0
+    }
+  ],
+  "teams": [
+    {
+      "rank_position": 1,
+      "team_name": "魔神",
+      "score": "60.69",
+      "kills": 33
+    },
+    {
+      "rank_position": 2,
+      "team_name": "浪人生",
+      "score": "5.24",
+      "kills": 7
+    },
+    {
+      "rank_position": 3,
+      "team_name": "くん民",
+      "score": "0.28",
+      "kills": 4
+    },
+    {
+      "rank_position": 4,
+      "team_name": "けんた",
+      "score": "0.11",
+      "kills": 0
+    }
+  ],
+  "minimap": {
+    "bm": "eAGlksESg0AIQ6mYpf//xR2ykF2t00v3oOIjCTia/Xf8t9z9seFdqp/Q7OXzPGWktDBvqweAAWbeHAA6CeFZLm1WQI2JCFKUtljRyIOQeApbTJqXiqVWyaLBaRvWXKK40omTIqIXTq1ZOxg49HqRcKMGrtTt0tZn+KK5jnvR6TPGptZjhYyReCVSuV5QO6l8dypvhs6gNhtQcE2k6TUFO0jPk5tr9WwxGZxUtPOUX6s1FXAcrK5eqo7Et7N98xvJUrT+0tnShh9wZgtd",
+    "cp": {
+      "1": "#8B4513",
+      "2": "#9ca3af",
+      "3": "#3081e8",
+      "4": "#30e881",
+      "5": "#3081e8",
+      "6": "#3081e8",
+      "7": "#e8a930",
+      "8": "#e83098"
+    },
+    "sz": 30
+  }
+}

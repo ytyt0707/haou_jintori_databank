@@ -1,0 +1,90 @@
+{
+  "round_id": 155243,
+  "game_mode": "TEAM",
+  "player_count": 8,
+  "played_at": "2026-12-31T10:51:10.000Z",
+  "players": [
+    {
+      "rank_position": 1,
+      "player_name": "[魔神] 名無しJY",
+      "team": "魔神",
+      "emoji": "👿",
+      "score": "12.30",
+      "kills": 11
+    },
+    {
+      "rank_position": 2,
+      "player_name": "[魔神] 山神",
+      "team": "魔神",
+      "emoji": "🐲",
+      "score": "7.50",
+      "kills": 3
+    },
+    {
+      "rank_position": 3,
+      "player_name": "[魔神] 名無しmd",
+      "team": "魔神",
+      "emoji": "👿",
+      "score": "2.97",
+      "kills": 5
+    },
+    {
+      "rank_position": 4,
+      "player_name": "[くん民] カプテテフしこ勢",
+      "team": "くん民",
+      "emoji": "😍",
+      "score": "2.18",
+      "kills": 10
+    },
+    {
+      "rank_position": 5,
+      "player_name": "[くん民] バケモンBBS",
+      "team": "くん民",
+      "emoji": "🐹",
+      "score": "2.13",
+      "kills": 15
+    },
+    {
+      "rank_position": 6,
+      "player_name": "[浪人生] 共通テスト死ね",
+      "team": "浪人生",
+      "emoji": "📝",
+      "score": "0.10",
+      "kills": 13
+    }
+  ],
+  "teams": [
+    {
+      "rank_position": 1,
+      "team_name": "魔神",
+      "score": "22.77",
+      "kills": 19
+    },
+    {
+      "rank_position": 2,
+      "team_name": "くん民",
+      "score": "4.31",
+      "kills": 25
+    },
+    {
+      "rank_position": 3,
+      "team_name": "浪人生",
+      "score": "0.10",
+      "kills": 13
+    }
+  ],
+  "minimap": {
+    "bm": "eAGdkOESwyAIg7Misvd/4l2C2M3a7W78sOqXRCjAOmbpuCwDAscCAHf3Q/YLSujO+DvYhDe0qQC01jbYiZO6rbwBp+dCP9R7+pyaPZ/4z83XVPtCzcwQd6+aRdZVQGNSmPy9M6qqjBHBS0HD5JnaSQ2gk4oyY+AuW2dh9UYg1APD+xu1GONkh8w8kxmcrwyvcN6wmfoT5zDl1bhqpavPMWztsxeKFFbXmQyOqRrnh5pKaeptPp2SChqG5fOTvgDvVgSn",
+    "cp": {
+      "1": "#8B4513",
+      "2": "#9ca3af",
+      "3": "#e86430",
+      "4": "#30e892",
+      "5": "#30e892",
+      "6": "#e86430",
+      "7": "#e86430",
+      "8": "#e83075"
+    },
+    "sz": 30
+  }
+}
