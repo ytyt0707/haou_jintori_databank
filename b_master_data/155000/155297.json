@@ -1,0 +1,95 @@
+{
+  "round_id": 155297,
+  "game_mode": "TEAM",
+  "player_count": 8,
+  "played_at": "2026-12-31T13:46:11.000Z",
+  "players": [
+    {
+      "rank_position": 1,
+      "player_name": "[なきち] なきなき",
+      "team": "なきち",
+      "emoji": "🐤",
+      "score": "27.80",
+      "kills": 10
+    },
+    {
+      "rank_position": 2,
+      "player_name": "[🇯🇵自民党] アベベ",
+      "team": "🇯🇵自民党",
+      "emoji": "👁️‍🗨️",
+      "score": "11.25",
+      "kills": 15
+    },
+    {
+      "rank_position": 3,
+      "player_name": "[🇯🇵自民党] 阿倍野晋二",
+      "team": "🇯🇵自民党",
+      "emoji": "🤩",
+      "score": "2.97",
+      "kills": 3
+    },
+    {
+      "rank_position": 4,
+      "player_name": "[くん民] カプテテフしこ勢",
+      "team": "くん民",
+      "emoji": "😍",
+      "score": "0.10",
+      "kills": 4
+    },
+    {
+      "rank_position": 5,
+      "player_name": "[ラー軍] ホルス神 𓅃",
+      "team": "ラー軍",
+      "emoji": "🦅",
+      "score": "0.09",
+      "kills": 8
+    },
+    {
+      "rank_position": 6,
+      "player_name": "[くん民] バケモンBBS",
+      "team": "くん民",
+      "emoji": "🐹",
+      "score": "0.09",
+      "kills": 7
+    }
+  ],
+  "teams": [
+    {
+      "rank_position": 1,
+      "team_name": "なきち",
+      "score": "27.80",
+      "kills": 10
+    },
+    {
+      "rank_position": 2,
+      "team_name": "🇯🇵自民党",
+      "score": "14.22",
+      "kills": 18
+    },
+    {
+      "rank_position": 3,
+      "team_name": "くん民",
+      "score": "0.19",
+      "kills": 11
+    },
+    {
+      "rank_position": 4,
+      "team_name": "ラー軍",
+      "score": "0.09",
+      "kills": 8
+    }
+  ],
+  "minimap": {
+    "bm": "eAGlklEOwzAIQ92IDe5/4gkDhbbRpGl8NCgvBsMGjNCRj1QBEUArIuMD5bWIQPVVnCcAlhOP1uabrE64pSqCoJeqqlVURZ3fKb0G2tKoye/7IQa8rceuNOBLAGBmXTv3kgMFdRzWfAvpOV6Yh5S+4FqpJy0xZwOwTgx27ua+jdU4+s6lnGJ127Q1pqY2WhtAVw+64mekP99NLTy05dvx+I9cTeds82jP8zbzHncDMVvu+A93Vm+Po7LN+RXi+Auz3QeQUgmd",
+    "cp": {
+      "1": "#8B4513",
+      "2": "#9ca3af",
+      "4": "#30e8e8",
+      "5": "#e86430",
+      "6": "#6ae830",
+      "7": "#e83064",
+      "8": "#30e8e8"
+    },
+    "sz": 30
+  }
+}
