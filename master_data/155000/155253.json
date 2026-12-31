@@ -1,0 +1,62 @@
+{
+  "round_id": 155253,
+  "game_mode": "TEAM",
+  "player_count": 5,
+  "played_at": "2026-12-31T20:23:36.0000",
+  "players": [
+    {
+      "rank_position": 1,
+      "player_name": "[共同体] 名無しXh",
+      "team": "共同体",
+      "emoji": "🥺",
+      "score": "30.50",
+      "kills": 10
+    },
+    {
+      "rank_position": 2,
+      "player_name": "[けんた] けんた",
+      "team": "けんた",
+      "emoji": "🙄",
+      "score": "6.97",
+      "kills": 2
+    },
+    {
+      "rank_position": 3,
+      "player_name": "[🇯🇵魔神] 山神",
+      "team": "🇯🇵魔神",
+      "emoji": "💀",
+      "score": "0.13",
+      "kills": 1
+    }
+  ],
+  "teams": [
+    {
+      "rank_position": 1,
+      "team_name": "共同体",
+      "score": "30.50",
+      "kills": 10
+    },
+    {
+      "rank_position": 2,
+      "team_name": "けんた",
+      "score": "6.97",
+      "kills": 2
+    },
+    {
+      "rank_position": 3,
+      "team_name": "🇯🇵魔神",
+      "score": "0.13",
+      "kills": 1
+    }
+  ],
+  "minimap": {
+    "bm": "eAF9kNEWRSEERGfJ/f9fvsukIjleim2MAk6MFKc+bwmOL3ozAEH8oBGXyVk9jOeeMDsDc4qQWq9xiwh9rVg6d0zpKdy34hQbilcD7V0LmePwhXfNMDumXV7Zs3ks6RqYYPi/4AKI5Lad/WBQRLTrIFYFVKF2pqBUdyTGRDYrWjovXJVubA0P6Ft39Mx+afloOjfUpuNpS0H7nfe4PxoIBIY=",
+    "cp": {
+      "2": "#9ca3af",
+      "3": "#36e830",
+      "4": "#e830ba",
+      "5": "#6e4de5"
+    },
+    "sz": 30
+  }
+}

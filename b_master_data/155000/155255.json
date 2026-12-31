@@ -1,0 +1,79 @@
+{
+  "round_id": 155255,
+  "game_mode": "TEAM",
+  "player_count": 7,
+  "played_at": "2026-12-31T11:30:05.000Z",
+  "players": [
+    {
+      "rank_position": 1,
+      "player_name": "[🇯🇵ONJ] 山神",
+      "team": "🇯🇵ONJ",
+      "emoji": "💀",
+      "score": "3.06",
+      "kills": 8
+    },
+    {
+      "rank_position": 2,
+      "player_name": "[魔神] 名無しLw",
+      "team": "魔神",
+      "emoji": "👿",
+      "score": "0.17",
+      "kills": 8
+    },
+    {
+      "rank_position": 3,
+      "player_name": "[🇫🇷デパ] 芙羽",
+      "team": "🇫🇷デパ",
+      "emoji": "🥐",
+      "score": "0.17",
+      "kills": 0
+    },
+    {
+      "rank_position": 4,
+      "player_name": "[🇫🇷デパ] 珉珉",
+      "team": "🇫🇷デパ",
+      "emoji": "🤍",
+      "score": "0.02",
+      "kills": 4
+    },
+    {
+      "rank_position": 5,
+      "player_name": "[魔神] 名無しQ2",
+      "team": "魔神",
+      "emoji": "👿",
+      "score": "0.00",
+      "kills": 15
+    }
+  ],
+  "teams": [
+    {
+      "rank_position": 1,
+      "team_name": "🇯🇵ONJ",
+      "score": "3.06",
+      "kills": 8
+    },
+    {
+      "rank_position": 2,
+      "team_name": "🇫🇷デパ",
+      "score": "0.18",
+      "kills": 4
+    },
+    {
+      "rank_position": 3,
+      "team_name": "魔神",
+      "score": "0.17",
+      "kills": 8
+    }
+  ],
+  "minimap": {
+    "bm": "eAGNkoEOhDAIQ7tG4v//8aUMHMzd5TBRx2sZQwEPcnhgzHW5EyQw8XhjkFIM6lmD8Ev5iEaVkzeiMpT8xGil03Ni8ppZSnpZeGUkdWhV8vTUNwyJHzAq+1CqNRxPT63jKcym9GxWXyT1w7+whgUzms/7hZUwM4DtPEtnimhuZfOtUKrKHmk9Nj6nGu3vzv4tG+Vky97pnWM6Vr6X+OupJPkJ/6Frn+3tOIsrRUeacPu7PiRiAqM=",
+    "cp": {
+      "1": "#8B4513",
+      "2": "#9ca3af",
+      "4": "#30d7e8",
+      "5": "#9ca3af",
+      "7": "#c030e8"
+    },
+    "sz": 30
+  }
+}
