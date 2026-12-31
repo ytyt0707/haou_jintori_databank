@@ -1,0 +1,75 @@
+{
+  "round_id": 155209,
+  "game_mode": "TEAM",
+  "player_count": 7,
+  "played_at": "2026-12-31T09:00:54.000Z",
+  "players": [
+    {
+      "rank_position": 1,
+      "player_name": "[くん民] カプテテフしこ勢",
+      "team": "くん民",
+      "emoji": "😍",
+      "score": "0.14",
+      "kills": 6
+    },
+    {
+      "rank_position": 2,
+      "player_name": "[くん民] 山神",
+      "team": "くん民",
+      "emoji": "😀",
+      "score": "0.11",
+      "kills": 9
+    },
+    {
+      "rank_position": 3,
+      "player_name": "[魔神] 名無しlr",
+      "team": "魔神",
+      "emoji": "👿",
+      "score": "0.10",
+      "kills": 7
+    },
+    {
+      "rank_position": 4,
+      "player_name": "[くん民] たぬきき",
+      "team": "くん民",
+      "emoji": "🥺",
+      "score": "0.10",
+      "kills": 6
+    },
+    {
+      "rank_position": 5,
+      "player_name": "[魔神] 名無し7P",
+      "team": "魔神",
+      "emoji": "👿",
+      "score": "0.10",
+      "kills": 6
+    }
+  ],
+  "teams": [
+    {
+      "rank_position": 1,
+      "team_name": "くん民",
+      "score": "0.35",
+      "kills": 21
+    },
+    {
+      "rank_position": 2,
+      "team_name": "魔神",
+      "score": "0.21",
+      "kills": 13
+    }
+  ],
+  "minimap": {
+    "bm": "eAHtkDsOwDAIQx/0d/8bV6kKlau0ysIWFiye7QHojd3TY4BSV9c768rNrBVkxl0MF3goCM1UCA3HNfZ/Nlwleylphe2rd0+wphoQx4BnWmo/cALhzgBU",
+    "cp": {
+      "1": "#8B4513",
+      "2": "#9ca3af",
+      "3": "#e230e8",
+      "4": "#e230e8",
+      "5": "#e230e8",
+      "6": "#30e85e",
+      "7": "#30e85e"
+    },
+    "sz": 30
+  }
+}
