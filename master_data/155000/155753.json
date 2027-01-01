@@ -1,0 +1,51 @@
+{
+  "round_id": 155753,
+  "game_mode": "TEAM",
+  "player_count": 5,
+  "played_at": "2027-01-01T23:25:09.0000",
+  "players": [
+    {
+      "rank_position": 1,
+      "player_name": "[🍂たぬき] たぬきき",
+      "team": "🍂たぬき",
+      "emoji": "🥺",
+      "score": "13.01",
+      "kills": 2
+    },
+    {
+      "rank_position": 2,
+      "player_name": "名無しEN",
+      "team": "",
+      "emoji": "🥴",
+      "score": "3.64",
+      "kills": 8
+    },
+    {
+      "rank_position": 3,
+      "player_name": "[🍂たぬき] いただきマウス",
+      "team": "🍂たぬき",
+      "emoji": "🥺",
+      "score": "0.20",
+      "kills": 0
+    }
+  ],
+  "teams": [
+    {
+      "rank_position": 1,
+      "team_name": "🍂たぬき",
+      "score": "13.21",
+      "kills": 2
+    }
+  ],
+  "minimap": {
+    "bm": "eAHFkFEOgDAIQ7sV739lUxeYoDPxw8g+BjzasAFfhH1h+t6ztaWmKZYUMI/LDPFASU5apSQ30q1vaYgrBYu1pT+muDsfqxcDmtGfdOVmDKoVktiCqi1xwlpM4tGMZM6IejUz7+Q7BtHH6Wce6o5+xBliaiGcGBIt6O9yBxvRAmo=",
+    "cp": {
+      "1": "#8B4513",
+      "2": "#9ca3af",
+      "3": "#30e85e",
+      "4": "#8B4513",
+      "5": "#8B4513"
+    },
+    "sz": 30
+  }
+}
