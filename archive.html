@@ -557,7 +557,7 @@
             let tDay = String(today.getDate()).padStart(2, '0');
             let tAMPM = "PM";
             let tData = {};
-            let tFullData = null; // JSONを一度だけ読み込んで保持
+            const tYearCache = {}; // 年ごとのJSONを一度だけ読み込んで保持（id_time_button_YYYY）
 
             function updateDateDisplay() {
                 document.getElementById('current-date-display').innerText = `${tYear}/${tMonth}/${tDay}`;
@@ -598,26 +598,28 @@
                 });
             };
 
-            async function ensureFullData() {
-                if (tFullData) return true;
-                const url = `./analysis_data/id_time_button_2026/id_time_button.json`;
+            async function ensureFullData(year) {
+                if (year in tYearCache) return tYearCache[year];
+                const url = `./analysis_data/id_time_button_${year}/id_time_button.json`;
                 const container = document.getElementById('timeline-hours-container');
                 container.innerHTML = '<div style="color:#94a3b8; font-size:0.8rem;">⏳ 読込中...</div>';
                 try {
                     const res = await fetch(url);
                     if (!res.ok) throw new Error();
-                    tFullData = await res.json();
-                    return true;
+                    tYearCache[year] = await res.json();
                 } catch(e) {
-                    tFullData = null;
-                    return false;
+                    if (e instanceof TypeError) return null; // 通信エラーは次回再試行
+                    tYearCache[year] = null; // その年のファイルが無い
                 }
+                return tYearCache[year];
             }
 
             async function applyDayData(autoLoadFirst) {
-                const ok = await ensureFullData();
-                if (ok && tFullData[tYear] && tFullData[tYear][tMonth] && tFullData[tYear][tMonth][tDay]) {
-                    tData = tFullData[tYear][tMonth][tDay];
+                const year = tYear, month = tMonth, day = tDay;
+                const full = await ensureFullData(year);
+                if (year !== tYear || month !== tMonth || day !== tDay) return; // 読込中に日付が変わった
+                if (full && full[year] && full[year][month] && full[year][month][day]) {
+                    tData = full[year][month][day];
                 } else {
                     tData = {};
                 }
