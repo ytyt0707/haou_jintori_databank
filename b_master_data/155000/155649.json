@@ -1,0 +1,42 @@
+{
+  "round_id": 155649,
+  "game_mode": "TEAM",
+  "player_count": 4,
+  "played_at": "2027-01-01T08:47:51.000Z",
+  "players": [
+    {
+      "rank_position": 1,
+      "player_name": "[🇯🇵ONJ] 正面衝突狙う",
+      "team": "🇯🇵ONJ",
+      "emoji": "😈",
+      "score": "0.14",
+      "kills": 3
+    },
+    {
+      "rank_position": 2,
+      "player_name": "名無しnE",
+      "team": "",
+      "emoji": "😂",
+      "score": "0.14",
+      "kills": 2
+    }
+  ],
+  "teams": [
+    {
+      "rank_position": 1,
+      "team_name": "🇯🇵ONJ",
+      "score": "0.14",
+      "kills": 3
+    }
+  ],
+  "minimap": {
+    "bm": "eAHFjtEOgCAIRS+3/v+bG6glWNLWmmw+wOEeBHzR1cAAkNS3kZFqf8V7atNGbaenbaBbiNqiLGozuORJNQqEL9WL6g+p2trFe5RNH4xZ7DOXmUEkwb+FZ+KFbF94+/XpAz+RAMU=",
+    "cp": {
+      "1": "#8B4513",
+      "2": "#9ca3af",
+      "3": "#9ca3af",
+      "4": "#30e8c6"
+    },
+    "sz": 30
+  }
+}
