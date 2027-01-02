@@ -1,0 +1,51 @@
+{
+  "round_id": 156077,
+  "game_mode": "TEAM",
+  "player_count": 5,
+  "played_at": "2027-01-02T07:55:59.000Z",
+  "players": [
+    {
+      "rank_position": 1,
+      "player_name": "名無しCe",
+      "team": "",
+      "emoji": "💩",
+      "score": "15.75",
+      "kills": 5
+    },
+    {
+      "rank_position": 2,
+      "player_name": "[魔神] 名無しg1",
+      "team": "魔神",
+      "emoji": "👿",
+      "score": "0.30",
+      "kills": 1
+    },
+    {
+      "rank_position": 3,
+      "player_name": "[魔神] 名無しbk",
+      "team": "魔神",
+      "emoji": "👿",
+      "score": "0.15",
+      "kills": 6
+    }
+  ],
+  "teams": [
+    {
+      "rank_position": 1,
+      "team_name": "魔神",
+      "score": "0.46",
+      "kills": 7
+    }
+  ],
+  "minimap": {
+    "bm": "eAGlktsOwCAIQ6u4///lBRDvNlnGy9RDC0wBQARA3gMaYvSADYlj0045E9UsyY2brxp74bbI2oVDp0ZqWj2vLTWy00Va++/yURrTnWifvdPuHb9tYC4w+/k0dlE59stXb+EafgtX/AvQwv46PvqnxAQUIujSVVHHlJhzoRQP03JnLUwm4pQIHb1N7AJc",
+    "cp": {
+      "1": "#8B4513",
+      "2": "#9ca3af",
+      "3": "#604de5",
+      "4": "#e83098",
+      "5": "#e83098"
+    },
+    "sz": 30
+  }
+}
