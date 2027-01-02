@@ -1,0 +1,62 @@
+{
+  "round_id": 156117,
+  "game_mode": "TEAM",
+  "player_count": 5,
+  "played_at": "2027-01-02T19:05:40.0000",
+  "players": [
+    {
+      "rank_position": 1,
+      "player_name": "[経験値] はぐれメタル",
+      "team": "経験値",
+      "emoji": "🛸",
+      "score": "34.59",
+      "kills": 6
+    },
+    {
+      "rank_position": 2,
+      "player_name": "[けんた] けんた",
+      "team": "けんた",
+      "emoji": "🙄",
+      "score": "0.78",
+      "kills": 0
+    },
+    {
+      "rank_position": 3,
+      "player_name": "[キル練] 付け焼き刃",
+      "team": "キル練",
+      "emoji": "☄️",
+      "score": "0.00",
+      "kills": 4
+    }
+  ],
+  "teams": [
+    {
+      "rank_position": 1,
+      "team_name": "経験値",
+      "score": "34.59",
+      "kills": 6
+    },
+    {
+      "rank_position": 2,
+      "team_name": "けんた",
+      "score": "0.78",
+      "kills": 0
+    },
+    {
+      "rank_position": 3,
+      "team_name": "キル練",
+      "score": "0.00",
+      "kills": 4
+    }
+  ],
+  "minimap": {
+    "bm": "eAGdkFEOxCAIRNHg/a+8mcGhdKXNZvmolecDZQyEn2GIJ+hJT9E9qXeFLwrXvguoMvNm4lzJeCuq2BbdZnX32eSXC4e7ZErwvZEtlbcZ05CTjVuqU9EHRx6m7L7+p0suSmRL/SziMUbcUGmtdG3DYqOU7VGGqS+mNs0mQrnbSkLa8aSdXmEjV3xryc3P9FT3c6LCK+4gbQ6kp8yi9jv+AP0+Bj4=",
+    "cp": {
+      "1": "#8B4513",
+      "2": "#9ca3af",
+      "4": "#e830cb",
+      "5": "#30e83c"
+    },
+    "sz": 30
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "round_id": 156119,
+  "game_mode": "TEAM",
+  "player_count": 5,
+  "played_at": "2027-01-02T10:12:10.000Z",
+  "players": [
+    {
+      "rank_position": 1,
+      "player_name": "[マウス] いただきマウス",
+      "team": "マウス",
+      "emoji": "🐭",
+      "score": "49.04",
+      "kills": 1
+    },
+    {
+      "rank_position": 2,
+      "player_name": "[キル練] 付け八重歯",
+      "team": "キル練",
+      "emoji": "👄",
+      "score": "0.56",
+      "kills": 2
+    },
+    {
+      "rank_position": 3,
+      "player_name": "[キル練] 付け焼き刃",
+      "team": "キル練",
+      "emoji": "☄️",
+      "score": "0.15",
+      "kills": 7
+    }
+  ],
+  "teams": [
+    {
+      "rank_position": 1,
+      "team_name": "マウス",
+      "score": "49.04",
+      "kills": 1
+    },
+    {
+      "rank_position": 2,
+      "team_name": "キル練",
+      "score": "0.72",
+      "kills": 9
+    }
+  ],
+  "minimap": {
+    "bm": "eAG1kUEWxCAIQ6Mj979yBxGJQpd1UXn5EIQC+UiWSJEKT03moVTAJPpuSpqFOHwTDqFwDSgfUuqSwzyq5wwReae0OS/ge+BtoJ+u8hjXd6v9/IRXKDuiV7nGd64NGoyabVzStjDDeGhbmOi2A9AW3/iChseaiKHWHp3R+8UBzTDr3m9sdHJUNMyUXt72j2ZKTf/oAT8SCOU=",
+    "cp": {
+      "1": "#8B4513",
+      "2": "#9ca3af",
+      "3": "#e230e8",
+      "4": "#e230e8",
+      "5": "#8b4de5"
+    },
+    "sz": 30
+  }
+}
